@@ -29,6 +29,9 @@
 //////////////////////////////////////////////////////////////////////////////
 
 #include "SDL.h"
+#ifdef __wii__
+#include <wiiuse/wpad.h>
+#endif
 #include "Blue.h"
 #include <math.h>
 
@@ -85,6 +88,9 @@ static SDL_GameController *ms_Controllers[NUM_JOYSTICKS];
 //////////////////////////////////////////////////////////////////////////////
 extern void Joy_Init(void)
 	{
+#ifdef __wii__
+		WPAD_Init();
+#endif
         if (SDL_Init(SDL_INIT_JOYSTICK | SDL_INIT_GAMECONTROLLER) == -1)
             return;
         SDL_JoystickEventState(SDL_IGNORE);
@@ -124,11 +130,19 @@ static void calcAxis(SDL_GameController *controller, const SDL_GameControllerAxi
         *bits |= posbit;
 }
 
+#ifdef __wii__
+static inline void calcButton(U32 held, U32 button, U32 *bits, U32 posbit)
+{
+    if (held & button)
+        *bits |= posbit;
+}
+#else
 static inline void calcButton(SDL_GameController *controller, const SDL_GameControllerButton button, U32 *bits, const U32 posbit)
 {
     if (SDL_GameControllerGetButton(controller, button) != 0)
         *bits |= posbit;
 }
+#endif
 
 static void GetAxesNew(SDL_GameController* controller, Sint16* out_axis_MoveUpDown, Sint16* out_axis_MoveLeftRight, Sint16* out_axis_FireUpDown, Sint16* out_axis_FireLeftRight)
 {
@@ -234,7 +248,55 @@ extern bool GetDudeFireAngle(double* d_Angle)
 //
 //////////////////////////////////////////////////////////////////////////////
 extern void rspUpdateJoy(int16_t sJoy)
-	{
+	{			
+#ifdef __wii__
+		WPAD_ScanPads();
+
+		SDL_memcpy(&ms_ajsPrev[sJoy],
+				&ms_ajsCurr[sJoy],
+				sizeof(JoyState));
+
+		ms_ajsCurr[sJoy].u32Buttons = 0;
+
+		const u32 held = WPAD_ButtonsHeld(sJoy);
+		const u32 pressed = WPAD_ButtonsDown(sJoy);
+
+		WPADData *data = WPAD_Data(sJoy);
+
+		if (data != NULL && data->exp.type == WPAD_EXP_NUNCHUK)
+		{
+			const s8 x = data->exp.nunchuk.js.pos.x;
+			const s8 y = data->exp.nunchuk.js.pos.y;
+
+			ms_ajsCurr[sJoy].u32Axes = 0;
+
+			if (x > 20)
+				ms_ajsCurr[sJoy].u32Axes |= RSP_JOY_X_POS;
+			else if (x < -20)
+				ms_ajsCurr[sJoy].u32Axes |= RSP_JOY_X_NEG;
+
+			if (y < -20)
+				ms_ajsCurr[sJoy].u32Axes |= RSP_JOY_Y_POS;
+			else if (y > 20)
+				ms_ajsCurr[sJoy].u32Axes |= RSP_JOY_Y_NEG;
+
+
+			calcButton(held, WPAD_NUNCHUK_BUTTON_Z, &ms_ajsCurr[sJoy].u32Buttons, RSP_JOY_BUT_10);
+			calcButton(held, WPAD_NUNCHUK_BUTTON_C, &ms_ajsCurr[sJoy].u32Buttons, RSP_JOY_BUT_11);
+		}
+
+		calcButton(held, WPAD_BUTTON_UP, &ms_ajsCurr[sJoy].u32Buttons, RSP_JOY_BUT_12);
+		calcButton(held, WPAD_BUTTON_DOWN, &ms_ajsCurr[sJoy].u32Buttons, RSP_JOY_BUT_13);
+		calcButton(held, WPAD_BUTTON_LEFT, &ms_ajsCurr[sJoy].u32Buttons, RSP_JOY_BUT_14);
+		calcButton(held, WPAD_BUTTON_RIGHT, &ms_ajsCurr[sJoy].u32Buttons, RSP_JOY_BUT_15);
+		calcButton(held, WPAD_BUTTON_A, &ms_ajsCurr[sJoy].u32Buttons, RSP_JOY_BUT_1);
+		calcButton(held, WPAD_BUTTON_B, &ms_ajsCurr[sJoy].u32Buttons, RSP_JOY_BUT_2);
+		calcButton(held, WPAD_BUTTON_1, &ms_ajsCurr[sJoy].u32Buttons, RSP_JOY_BUT_3);
+		calcButton(held, WPAD_BUTTON_2, &ms_ajsCurr[sJoy].u32Buttons, RSP_JOY_BUT_4);
+		calcButton(held, WPAD_BUTTON_MINUS, &ms_ajsCurr[sJoy].u32Buttons, RSP_JOY_BUT_5);
+		calcButton(held, WPAD_BUTTON_PLUS, &ms_ajsCurr[sJoy].u32Buttons, RSP_JOY_BUT_6);
+		calcButton(held, WPAD_BUTTON_HOME, &ms_ajsCurr[sJoy].u32Buttons, RSP_JOY_BUT_7);			
+#else
         if ((sJoy > NUM_JOYSTICKS) || (ms_Controllers[sJoy] == NULL))
             return;
 
@@ -291,7 +353,7 @@ extern void rspUpdateJoy(int16_t sJoy)
 			ms_ajsCurr[sJoy].u32Buttons |= RSP_JOY_BUT_16;
 		if (TriggerRight > 16384)
 			ms_ajsCurr[sJoy].u32Buttons |= RSP_JOY_BUT_17;
-
+#endif
 	}
 
 //////////////////////////////////////////////////////////////////////////////

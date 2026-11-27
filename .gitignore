@@ -5,3 +5,4 @@
 *.nro
 *.nacp
 *.elf
+*build

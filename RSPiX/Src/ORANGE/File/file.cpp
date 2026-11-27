@@ -354,9 +354,14 @@ extern const char *FindCorrectFile(const char *_pszName, const char *pszMode)
     char *pszName = (char *) alloca(strlen(_pszName) + 1);
     strcpy(pszName, _pszName);
 
+#ifdef __wii__
+    static bool initialized = true;
+    static bool nohomedir = true;
+#else
     static bool initialized = false;
     static bool nohomedir = false;
-    static char prefpath[PATH_MAX];
+#endif
+	static char prefpath[PATH_MAX];
     if (!initialized)
     {
         TRACE("FindCorrectFile initializing...\n");
@@ -467,7 +472,7 @@ extern const char *FindCorrectFile(const char *_pszName, const char *pszMode)
         sprintf(finalname, "%s%s", prefpath, pszName);
     }
 
-    locateCorrectCase(finalname);
+	locateCorrectCase(finalname);
 
     if (bail_early)  // don't choose between prefpath and basedir?
         return(finalname);
@@ -524,7 +529,7 @@ extern const char *FindCorrectFile(const char *_pszName, const char *pszMode)
             locateCorrectCase(finalname);
         }
     }
-	
+
 	TRACE("finalname is \"%s\"\n", finalname);
 
     return finalname;

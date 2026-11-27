@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<app version="1">
+  <name>wii_postal</name>
+  <coder>Wolf3s</coder>
+  <version>1.0</version>
+  <release_date>@WII_DATE@</release_date>
+  <short_description>Postal 1 port for Nintendo Wii</short_description>
+  <long_description>Postal is a 1997 isometric shoot 'em up video game developed by Running with Scissors.</long_description>
+</app>

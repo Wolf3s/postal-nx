@@ -738,6 +738,23 @@ class CThing3d : public CThing
 		// else has used the same sample resource).  
 		// Plays a sample with volume adjustment.  This may require load from disk.
 		// Also, if no initial volume is specified, the distance to the ear is used.
+#ifdef __wii__
+		void PlaySample(										// Returns nothing.
+																	// Does not fail.
+			SampleMasterID	id,								// In:  Identifier of sample you want played.
+			SampleMaster::SoundCategory eType,			// In:  Sound Volume Category for user adjustment
+			int16_t	sInitialVolume	= -1,						// In:  Initial Sound Volume (0 - 255)
+																	// Negative indicates to use the distance to the
+																	// ear to determine the volume.
+			SampleMaster::SoundInstance*	psi = NULL,	// Out: Handle for adjusting sound volume
+			int32_t* plSampleDuration = NULL,				// Out: Sample duration in ms, if not NULL.
+			int32_t lLoopStartTime = -1,						// In:  Where to loop back to in milliseconds.
+																	//	-1 indicates no looping (unless m_sLoop is
+																	// explicitly set).
+			int32_t lLoopEndTime = 0,							// In:  Where to loop back from in milliseconds.
+																	// In:  If less than 1, the end + lLoopEndTime is used.
+			bool bPurgeSample = true);					// In:  Call ReleaseAndPurge rather than Release after playing
+#else
 		void PlaySample(										// Returns nothing.
 																	// Does not fail.
 			SampleMasterID	id,								// In:  Identifier of sample you want played.
@@ -753,7 +770,7 @@ class CThing3d : public CThing
 			int32_t lLoopEndTime = 0,							// In:  Where to loop back from in milliseconds.
 																	// In:  If less than 1, the end + lLoopEndTime is used.
 			bool bPurgeSample = false);					// In:  Call ReleaseAndPurge rather than Release after playing
-
+#endif
 
 		// Start a CAnimThing.
 		CAnimThing* StartAnim(					// Returns ptr to CAnimThing on success; NULL otherwise.

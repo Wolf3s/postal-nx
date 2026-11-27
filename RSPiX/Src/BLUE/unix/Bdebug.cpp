@@ -105,6 +105,12 @@ char* Debug_FileName(char* pszPath)
 #include <android/log.h>
 #define LOGI(...) ((void)__android_log_print(ANDROID_LOG_INFO,"DUKE", __VA_ARGS__))
 #endif
+
+#ifdef __wii__
+#include <gccore.h>
+static void *xfb = NULL;
+static GXRModeObj *rmode = NULL;
+#endif
 ///////////////////////////////////////////////////////////////////////////////
 //
 // Output a formatted debug string to the debug terminal/window.
@@ -113,7 +119,56 @@ char* Debug_FileName(char* pszPath)
 void rspTrace(char *frmt, ... )
 	{
  
-#if 0 
+#if 0
+	
+#ifdef __wii__
+    VIDEO_Init();
+
+    rmode = VIDEO_GetPreferredMode(NULL);
+    xfb = MEM_K0_TO_K1(SYS_AllocateFramebuffer(rmode));
+
+    console_init(
+        xfb,
+        20,
+        20,
+        rmode->fbWidth,
+        rmode->xfbHeight,
+        rmode->fbWidth * VI_DISPLAY_PIX_SZ
+    );
+
+    VIDEO_Configure(rmode);
+    VIDEO_SetNextFramebuffer(xfb);
+    VIDEO_SetBlack(false);
+    VIDEO_Flush();
+    VIDEO_WaitVSync();
+
+    if (rmode->viTVMode & VI_NON_INTERLACE)
+        VIDEO_WaitVSync();
+
+    va_list varp;
+    va_start(varp, frmt);
+
+    va_list varp_copy;
+    va_copy(varp_copy, varp);
+
+    vfprintf(stderr, frmt, varp);
+
+    FILE *fs = fopen("TRACE.TXT", "a+");
+
+    if (fs)
+    {
+        char szOutput[512];
+
+        vsnprintf(szOutput, sizeof(szOutput), frmt, varp_copy);
+
+        fprintf(fs, "%s", szOutput);
+
+        fclose(fs);
+    }
+
+    va_end(varp_copy);
+    va_end(varp);
+#else
 		va_list varp;
 		  
 		va_start(varp, frmt);    
@@ -143,6 +198,7 @@ void rspTrace(char *frmt, ... )
 	
 
 		va_end(varp);
+#endif
  #endif
 	}
 

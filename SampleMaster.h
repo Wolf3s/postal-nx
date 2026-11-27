@@ -1500,6 +1500,22 @@ void	SetSoundLocation(float fX, float fY, float fZ);
 void CacheSample(			// Returns nothing.
 	SampleMasterID	id);	// Identifier of sample you want played.
 
+#ifdef __wii__
+// Plays a sample with volume adjustment.  This may require load from disk.
+void PlaySample(										// Returns nothing.
+															// Does not fail.
+	SampleMasterID	id,								// In:  Identifier of sample you want played.
+	SampleMaster::SoundCategory eType,			// In:  Sound Volume Category for user adjustment
+	int16_t	sInitialVolume	= 255,					// In:  Initial Sound Volume (0 - 255)
+	SampleMaster::SoundInstance*	psi = NULL,	// Out: Handle for adjusting sound volume
+	int32_t* plSampleDuration = NULL,				// Out: Sample duration in ms, if not NULL.
+	int32_t lLoopStartTime = -1,						// In:  Where to loop back to in milliseconds.
+															//	-1 indicates no looping (unless m_sLoop is
+															// explicitly set).
+	int32_t lLoopEndTime = 0,							// In:  Where to loop back from in milliseconds.
+															// In:  If less than 1, the end + lLoopEndTime is used.
+	bool bPurgeSample = true);					// In:  Call ReleaseAndPurge rather than Release after playing
+#else
 // Plays a sample with volume adjustment.  This may require load from disk.
 void PlaySample(										// Returns nothing.
 															// Does not fail.
@@ -1514,6 +1530,7 @@ void PlaySample(										// Returns nothing.
 	int32_t lLoopEndTime = 0,							// In:  Where to loop back from in milliseconds.
 															// In:  If less than 1, the end + lLoopEndTime is used.
 	bool bPurgeSample = false);					// In:  Call ReleaseAndPurge rather than Release after playing
+#endif
 
 #if 0	// Backwards is for sux.  OOooooh grenader guy.  Just kidding.
 ///////////////////////////////////////////////////////////////////////////////////////////////////

@@ -158,6 +158,9 @@ extern void rspDoSystem(void)										// Returns nothing.
                     break;
             }
         }
+#ifdef __wii__
+        rspUpdateJoy(0);
+#endif         
 	}
 
 //////////////////////////////////////////////////////////////////////////////

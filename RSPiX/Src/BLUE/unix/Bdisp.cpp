@@ -754,8 +754,12 @@ TRACE("blah\n");
         SDL_RenderSetLogicalSize(sdlRenderer, FramebufferWidth, FramebufferHeight);
 		TRACE("SDL Renderer set: %ix%i\n", FramebufferWidth, FramebufferHeight);
 #endif
+#ifdef __wii__
+        sdlTexture = SDL_CreateTexture(sdlRenderer, SDL_PIXELFORMAT_BGRA8888, SDL_TEXTUREACCESS_STREAMING, FramebufferWidth, FramebufferHeight);
+#else
         sdlTexture = SDL_CreateTexture(sdlRenderer, SDL_PIXELFORMAT_ARGB8888, SDL_TEXTUREACCESS_STREAMING, FramebufferWidth, FramebufferHeight);
-        if (!sdlTexture)
+#endif
+		if (!sdlTexture)
         {
             char buf[128];
             SDL_snprintf(buf, sizeof (buf), "Couldn't create texture: %s", SDL_GetError());

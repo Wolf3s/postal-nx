@@ -384,6 +384,7 @@ int16_t CPerson::Load(				// Returns 0 if successfull, non-zero otherwise
 			}
 		}
 
+#ifndef __wii__
 		// Cache the samples that this type of person uses
 		TRACE("m_ePersonType = %d\n", m_ePersonType);
 		TRACE("NUM_ELEMENTS(g_apersons) = %d\n", NUM_ELEMENTS(g_apersons));
@@ -409,6 +410,7 @@ int16_t CPerson::Load(				// Returns 0 if successfull, non-zero otherwise
 		CacheSample(*(g_apersons[m_ePersonType].Sample.psmidRandom2));
 		CacheSample(*(g_apersons[m_ePersonType].Sample.psmidRandom3));
 		CacheSample(*(g_apersons[m_ePersonType].Sample.psmidRandom4));
+#endif
 
 		m_bCivilian = (g_apersons[m_ePersonType].eLifestyle == Personatorium::Civilian);
 		
