@@ -1,0 +1,619 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="CodeAnalysis|Xbox 360">
+      <Configuration>CodeAnalysis</Configuration>
+      <Platform>Xbox 360</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|Xbox 360">
+      <Configuration>Debug</Configuration>
+      <Platform>Xbox 360</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Profile|Xbox 360">
+      <Configuration>Profile</Configuration>
+      <Platform>Xbox 360</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Profile_FastCap|Xbox 360">
+      <Configuration>Profile_FastCap</Configuration>
+      <Platform>Xbox 360</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Xbox 360">
+      <Configuration>Release</Configuration>
+      <Platform>Xbox 360</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release_LTCG|Xbox 360">
+      <Configuration>Release_LTCG</Configuration>
+      <Platform>Xbox 360</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{4A6FCEE0-96F8-4AEA-BFA9-9ACA7702AC8A}</ProjectGuid>
+    <Keyword>Xbox360Proj</Keyword>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='CodeAnalysis|Xbox 360'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Xbox 360'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Profile|Xbox 360'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Profile_FastCap|Xbox 360'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Xbox 360'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release_LTCG|Xbox 360'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='CodeAnalysis|Xbox 360'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Xbox 360'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Profile|Xbox 360'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Profile_FastCap|Xbox 360'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Xbox 360'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release_LTCG|Xbox 360'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Xbox 360'">
+    <LinkIncremental>true</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='CodeAnalysis|Xbox 360'">
+    <LinkIncremental>true</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Profile|Xbox 360'">
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Profile_FastCap|Xbox 360'">
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Xbox 360'">
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release_LTCG|Xbox 360'">
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Xbox 360'">
+    <ClCompile>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <Optimization>Disabled</Optimization>
+      <ExceptionHandling>false</ExceptionHandling>
+      <MinimalRebuild>true</MinimalRebuild>
+      <BufferSecurityCheck>false</BufferSecurityCheck>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <PreprocessorDefinitions>_DEBUG;_XBOX;WIN32;TARGET=POSTAL_2015;LOCALE=US;__XBOX_360__</PreprocessorDefinitions>
+      <CallAttributedProfiling>Callcap</CallAttributedProfiling>
+      <AdditionalIncludeDirectories>./;3rdparty360/SDL2x360/include;RSPiX;RSPiX/Inc;RSPiX/Src;RSPiX/Src/BLUE;RSPiX/Src/BLUE/unix;RSPiX/Src/CYAN;RSPiX/Src/CYAN/Unix;RSPiX/Src/ORANGE;RSPiX/Src/ORANGE/CDT;RSPiX/Src/ORANGE/GameLib;RSPiX/Src/ORANGE/File;RSPiX/Src/ORANGE/Multigrid;RSPiX/Src/GREEN/Image;WishPiX;WishPiX/Spry</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <ProgramDatabaseFile>$(OutDir)$(ProjectName).pdb</ProgramDatabaseFile>
+      <AdditionalDependencies>xapilibd.lib;d3d9d.lib;d3dx9d.lib;xgraphicsd.lib;xboxkrnl.lib;xnetd.lib;xaudiod2.lib;xactd3.lib;x3daudiod.lib;xmcored.lib;xbdm.lib;vcompd.lib;SDL2x360.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>3rdparty360/SDL2x360/Debug;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='CodeAnalysis|Xbox 360'">
+    <ClCompile>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <WarningLevel>Level4</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <Optimization>Disabled</Optimization>
+      <ExceptionHandling>false</ExceptionHandling>
+      <MinimalRebuild>true</MinimalRebuild>
+      <PREfast>AnalyzeOnly</PREfast>
+      <BufferSecurityCheck>false</BufferSecurityCheck>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <PreprocessorDefinitions>_DEBUG;_XBOX</PreprocessorDefinitions>
+      <CallAttributedProfiling>Callcap</CallAttributedProfiling>
+    </ClCompile>
+    <Link>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <ProgramDatabaseFile>$(OutDir)$(ProjectName).pdb</ProgramDatabaseFile>
+      <AdditionalDependencies>xapilibd.lib;d3d9d.lib;d3dx9d.lib;xgraphicsd.lib;xboxkrnl.lib;xnetd.lib;xaudiod2.lib;xactd3.lib;x3daudiod.lib;xmcored.lib;xbdm.lib;vcompd.lib</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Profile|Xbox 360'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <Optimization>Full</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <ExceptionHandling>false</ExceptionHandling>
+      <StringPooling>true</StringPooling>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <FavorSizeOrSpeed>Size</FavorSizeOrSpeed>
+      <BufferSecurityCheck>false</BufferSecurityCheck>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <PreprocessorDefinitions>NDEBUG;_XBOX;PROFILE</PreprocessorDefinitions>
+      <CallAttributedProfiling>Callcap</CallAttributedProfiling>
+    </ClCompile>
+    <Link>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableCOMDATFolding>false</EnableCOMDATFolding>
+      <IgnoreSpecificDefaultLibraries>xapilib.lib</IgnoreSpecificDefaultLibraries>
+      <OptimizeReferences>true</OptimizeReferences>
+      <ProgramDatabaseFile>$(OutDir)$(ProjectName).pdb</ProgramDatabaseFile>
+      <SetChecksum>true</SetChecksum>
+      <AdditionalDependencies>xapilibi.lib;d3d9i.lib;d3dx9.lib;xgraphics.lib;xboxkrnl.lib;xnet.lib;xaudio2.lib;xact3i.lib;x3daudioi.lib;xmcorei.lib;xbdm.lib;vcomp.lib</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Profile_FastCap|Xbox 360'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <Optimization>Full</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <ExceptionHandling>false</ExceptionHandling>
+      <StringPooling>true</StringPooling>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <CallAttributedProfiling>Fastcap</CallAttributedProfiling>
+      <FavorSizeOrSpeed>Size</FavorSizeOrSpeed>
+      <BufferSecurityCheck>false</BufferSecurityCheck>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <PreprocessorDefinitions>NDEBUG;_XBOX;PROFILE;FASTCAP</PreprocessorDefinitions>
+    </ClCompile>
+    <Link>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableCOMDATFolding>false</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <ProgramDatabaseFile>$(OutDir)$(ProjectName).pdb</ProgramDatabaseFile>
+      <SetChecksum>true</SetChecksum>
+      <AdditionalDependencies>xapilib.lib;d3d9.lib;d3dx9.lib;xgraphics.lib;xboxkrnl.lib;xnet.lib;xaudio2.lib;xact3.lib;x3daudio.lib;xmcore.lib;vcomp.lib;xbdm.lib</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Xbox 360'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <Optimization>Full</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <StringPooling>true</StringPooling>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <FavorSizeOrSpeed>Size</FavorSizeOrSpeed>
+      <ExceptionHandling>false</ExceptionHandling>
+      <BufferSecurityCheck>false</BufferSecurityCheck>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <PreprocessorDefinitions>NDEBUG;_XBOX;WIN32;TARGET=POSTAL_2015;LOCALE=US;__XBOX_360__;ALLOW_TWINSTICK</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>./;3rdparty360/SDL2x360/include;RSPiX;RSPiX/Inc;RSPiX/Src;RSPiX/Src/BLUE;RSPiX/Src/BLUE/unix;RSPiX/Src/CYAN;RSPiX/Src/CYAN/Unix;RSPiX/Src/ORANGE;RSPiX/Src/ORANGE/CDT;RSPiX/Src/ORANGE/GameLib;RSPiX/Src/ORANGE/File;RSPiX/Src/ORANGE/Multigrid;RSPiX/Src/GREEN/Image;WishPiX;WishPiX/Spry</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <ProgramDatabaseFile>$(OutDir)$(ProjectName).pdb</ProgramDatabaseFile>
+      <SetChecksum>true</SetChecksum>
+      <AdditionalDependencies>xapilib.lib;d3d9.lib;d3dx9.lib;xgraphics.lib;xboxkrnl.lib;xnet.lib;xaudio2.lib;xact3.lib;x3daudio.lib;xmcore.lib;vcomp.lib;SDL2x360.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>3rdparty360/SDL2x360/Release;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release_LTCG|Xbox 360'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <Optimization>Full</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <StringPooling>true</StringPooling>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <FavorSizeOrSpeed>Size</FavorSizeOrSpeed>
+      <ExceptionHandling>false</ExceptionHandling>
+      <BufferSecurityCheck>false</BufferSecurityCheck>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <PreprocessorDefinitions>NDEBUG;_XBOX;LTCG</PreprocessorDefinitions>
+    </ClCompile>
+    <Link>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <ProgramDatabaseFile>$(OutDir)$(ProjectName).pdb</ProgramDatabaseFile>
+      <SetChecksum>true</SetChecksum>
+      <AdditionalDependencies>xapilib.lib;d3d9ltcg.lib;d3dx9.lib;xgraphics.lib;xboxkrnl.lib;xnet.lib;xaudio2.lib;xact3ltcg.lib;x3daudioltcg.lib;xmcoreltcg.lib;vcomp.lib</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="aivars.cpp" />
+    <ClCompile Include="alpha.cpp" />
+    <ClCompile Include="alphablitforpostal.cpp" />
+    <ClCompile Include="Anim3D.cpp" />
+    <ClCompile Include="AnimThing.cpp" />
+    <ClCompile Include="ball.cpp" />
+    <ClCompile Include="band.cpp" />
+    <ClCompile Include="barrel.cpp" />
+    <ClCompile Include="bouy.cpp" />
+    <ClCompile Include="BufQ.cpp" />
+    <ClCompile Include="bulletFest.cpp" />
+    <ClCompile Include="camera.cpp" />
+    <ClCompile Include="character.cpp" />
+    <ClCompile Include="chunk.cpp" />
+    <ClCompile Include="crawler.cpp" />
+    <ClCompile Include="credits.cpp" />
+    <ClCompile Include="cutscene.cpp" />
+    <ClCompile Include="deathWad.cpp" />
+    <ClCompile Include="demon.cpp" />
+    <ClCompile Include="dispenser.cpp" />
+    <ClCompile Include="doofus.cpp" />
+    <ClCompile Include="dude.cpp" />
+    <ClCompile Include="encrypt.cpp" />
+    <ClCompile Include="explode.cpp" />
+    <ClCompile Include="fire.cpp" />
+    <ClCompile Include="fireball.cpp" />
+    <ClCompile Include="firebomb.cpp" />
+    <ClCompile Include="flag.cpp" />
+    <ClCompile Include="flagbase.cpp" />
+    <ClCompile Include="game.cpp" />
+    <ClCompile Include="gameedit.cpp" />
+    <ClCompile Include="GameSettings.cpp" />
+    <ClCompile Include="goaltimer.cpp" />
+    <ClCompile Include="grenade.cpp" />
+    <ClCompile Include="grip.cpp" />
+    <ClCompile Include="heatseeker.cpp" />
+    <ClCompile Include="hood.cpp" />
+    <ClCompile Include="IdBank.cpp" />
+    <ClCompile Include="input.cpp" />
+    <ClCompile Include="InputSettings.cpp" />
+    <ClCompile Include="InputSettingsDlg.cpp" />
+    <ClCompile Include="item3d.cpp" />
+    <ClCompile Include="keys.cpp" />
+    <ClCompile Include="localize.cpp" />
+    <ClCompile Include="Log.cpp" />
+    <ClCompile Include="logtab.cpp" />
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="malphagen.cpp" />
+    <ClCompile Include="MemFileFest.cpp" />
+    <ClCompile Include="menus.cpp" />
+    <ClCompile Include="MenuSettings.cpp" />
+    <ClCompile Include="MenuTrans.cpp" />
+    <ClCompile Include="mine.cpp" />
+    <ClCompile Include="napalm.cpp" />
+    <ClCompile Include="navnet.cpp" />
+    <ClCompile Include="net.cpp" />
+    <ClCompile Include="NetBrowse.cpp" />
+    <ClCompile Include="NetClient.cpp" />
+    <ClCompile Include="NetDlg.cpp" />
+    <ClCompile Include="netmsgr.cpp" />
+    <ClCompile Include="NetServer.cpp" />
+    <ClCompile Include="organ.cpp" />
+    <ClCompile Include="ostrich.cpp" />
+    <ClCompile Include="person.cpp" />
+    <ClCompile Include="Personatorium.cpp" />
+    <ClCompile Include="play.cpp" />
+    <ClCompile Include="PowerUp.cpp" />
+    <ClCompile Include="ProtoBSDIP.cpp" />
+    <ClCompile Include="pylon.cpp" />
+    <ClCompile Include="realm.cpp" />
+    <ClCompile Include="rocket.cpp" />
+    <ClCompile Include="RSPiX.cpp" />
+    <ClCompile Include="RSPiX\Src\BLUE\unix\Bdebug.cpp" />
+    <ClCompile Include="RSPiX\Src\BLUE\unix\Bdisp.cpp" />
+    <ClCompile Include="RSPiX\Src\BLUE\unix\Bjoy.cpp" />
+    <ClCompile Include="RSPiX\Src\BLUE\unix\Bkey.cpp" />
+    <ClCompile Include="RSPiX\Src\BLUE\unix\Bmain.cpp" />
+    <ClCompile Include="RSPiX\Src\BLUE\unix\Bmouse.cpp" />
+    <ClCompile Include="RSPiX\Src\BLUE\unix\Bsound.cpp" />
+    <ClCompile Include="RSPiX\Src\BLUE\unix\Btime.cpp" />
+    <ClCompile Include="RSPiX\Src\CYAN\Unix\uColors.cpp" />
+    <ClCompile Include="RSPiX\Src\CYAN\Unix\uDialog.cpp" />
+    <ClCompile Include="RSPiX\Src\CYAN\Unix\uPath.cpp" />
+    <ClCompile Include="RSPiX\Src\GREEN\3D\pipeline.cpp" />
+    <ClCompile Include="RSPiX\Src\GREEN\3D\render.cpp" />
+    <ClCompile Include="RSPiX\Src\GREEN\3D\types3d.cpp" />
+    <ClCompile Include="RSPiX\Src\GREEN\3D\zbuffer.cpp" />
+    <ClCompile Include="RSPiX\Src\GREEN\BLiT\alphablit.cpp" />
+    <ClCompile Include="RSPiX\Src\GREEN\BLiT\BLIT.cpp" />
+    <ClCompile Include="RSPiX\Src\GREEN\BLiT\BLITINIT.cpp" />
+    <ClCompile Include="RSPiX\Src\GREEN\BLiT\BLiTT.cpp" />
+    <ClCompile Include="RSPiX\Src\GREEN\BLiT\CFNT.cpp" />
+    <ClCompile Include="RSPiX\Src\GREEN\BLiT\Fspr1.cpp" />
+    <ClCompile Include="RSPiX\Src\GREEN\BLiT\FSPR8.cpp" />
+    <ClCompile Include="RSPiX\Src\GREEN\BLiT\line.cpp" />
+    <ClCompile Include="RSPiX\Src\GREEN\BLiT\mono.cpp" />
+    <ClCompile Include="RSPiX\Src\GREEN\BLiT\Rotate96.cpp" />
+    <ClCompile Include="RSPiX\Src\GREEN\BLiT\RPrint.cpp" />
+    <ClCompile Include="RSPiX\Src\GREEN\BLiT\ScaleFlat.cpp" />
+    <ClCompile Include="RSPiX\Src\GREEN\Hot\hot.cpp" />
+    <ClCompile Include="RSPiX\Src\GREEN\Image\Image.cpp" />
+    <ClCompile Include="RSPiX\Src\GREEN\Image\Imagecon.cpp" />
+    <ClCompile Include="RSPiX\Src\GREEN\Image\ImageFile.cpp" />
+    <ClCompile Include="RSPiX\Src\GREEN\Image\pal.cpp" />
+    <ClCompile Include="RSPiX\Src\GREEN\Image\PalFile.cpp" />
+    <ClCompile Include="RSPiX\Src\GREEN\InputEvent\InputEvent.cpp" />
+    <ClCompile Include="RSPiX\Src\GREEN\Mix\mix.cpp" />
+    <ClCompile Include="RSPiX\Src\GREEN\Mix\MixBuf.cpp" />
+    <ClCompile Include="RSPiX\Src\GREEN\Sample\sample.cpp" />
+    <ClCompile Include="RSPiX\Src\GREEN\SndFx\SndFx.cpp" />
+    <ClCompile Include="RSPiX\Src\GREEN\Snd\snd.cpp" />
+    <ClCompile Include="RSPiX\Src\GREEN\Task\task.cpp" />
+    <ClCompile Include="RSPiX\Src\ORANGE\Attribute\attribute.cpp" />
+    <ClCompile Include="RSPiX\Src\ORANGE\Channel\channel.cpp" />
+    <ClCompile Include="RSPiX\Src\ORANGE\color\colormatch.cpp" />
+    <ClCompile Include="RSPiX\Src\ORANGE\color\dithermatch.cpp" />
+    <ClCompile Include="RSPiX\Src\ORANGE\DirtRect\DirtRect.cpp" />
+    <ClCompile Include="RSPiX\Src\ORANGE\File\file.cpp" />
+    <ClCompile Include="RSPiX\Src\ORANGE\GameLib\ANIMSPRT.cpp" />
+    <ClCompile Include="RSPiX\Src\ORANGE\GameLib\Region.cpp" />
+    <ClCompile Include="RSPiX\Src\ORANGE\GameLib\SHAPES.cpp" />
+    <ClCompile Include="RSPiX\Src\ORANGE\GameLib\SPRITE.cpp" />
+    <ClCompile Include="RSPiX\Src\ORANGE\GUI\btn.cpp" />
+    <ClCompile Include="RSPiX\Src\ORANGE\GUI\dlg.cpp" />
+    <ClCompile Include="RSPiX\Src\ORANGE\GUI\edit.cpp" />
+    <ClCompile Include="RSPiX\Src\ORANGE\GUI\guiItem.cpp" />
+    <ClCompile Include="RSPiX\Src\ORANGE\GUI\ListBox.cpp" />
+    <ClCompile Include="RSPiX\Src\ORANGE\GUI\ListContents.cpp" />
+    <ClCompile Include="RSPiX\Src\ORANGE\GUI\MultiBtn.cpp" />
+    <ClCompile Include="RSPiX\Src\ORANGE\GUI\ProcessGui.cpp" />
+    <ClCompile Include="RSPiX\Src\ORANGE\GUI\PushBtn.cpp" />
+    <ClCompile Include="RSPiX\Src\ORANGE\GUI\scrollbar.cpp" />
+    <ClCompile Include="RSPiX\Src\ORANGE\GUI\txt.cpp" />
+    <ClCompile Include="RSPiX\Src\ORANGE\IFF\iff.cpp" />
+    <ClCompile Include="RSPiX\Src\ORANGE\ImageTools\lasso.cpp" />
+    <ClCompile Include="RSPiX\Src\ORANGE\Laymage\laymage.cpp" />
+    <ClCompile Include="RSPiX\Src\ORANGE\Meter\meter.cpp" />
+    <ClCompile Include="RSPiX\Src\ORANGE\MsgBox\MsgBox.cpp" />
+    <ClCompile Include="RSPiX\Src\ORANGE\MultiGrid\MultiGrid.cpp" />
+    <ClCompile Include="RSPiX\Src\ORANGE\MultiGrid\MultiGridIndirect.cpp" />
+    <ClCompile Include="RSPiX\Src\ORANGE\Parse\SimpleBatch.cpp" />
+    <ClCompile Include="RSPiX\Src\ORANGE\QuickMath\FixedPoint.cpp" />
+    <ClCompile Include="RSPiX\Src\ORANGE\QuickMath\QuickMath.cpp" />
+    <ClCompile Include="RSPiX\Src\ORANGE\RString\rstring.cpp" />
+    <ClCompile Include="RSPiX\Src\ORANGE\str\str.cpp" />
+    <ClCompile Include="SampleMaster.cpp" />
+    <ClCompile Include="scene.cpp" />
+    <ClCompile Include="score.cpp" />
+    <ClCompile Include="sentry.cpp" />
+    <ClCompile Include="settings.cpp" />
+    <ClCompile Include="smash.cpp" />
+    <ClCompile Include="SndRelay.cpp" />
+    <ClCompile Include="socket.cpp" />
+    <ClCompile Include="SoundThing.cpp" />
+    <ClCompile Include="StockPile.cpp" />
+    <ClCompile Include="TexEdit.cpp" />
+    <ClCompile Include="thing.cpp" />
+    <ClCompile Include="Thing3d.cpp" />
+    <ClCompile Include="title.cpp" />
+    <ClCompile Include="toolbar.cpp" />
+    <ClCompile Include="trigger.cpp" />
+    <ClCompile Include="TriggerRegions.cpp" />
+    <ClCompile Include="update.cpp" />
+    <ClCompile Include="warp.cpp" />
+    <ClCompile Include="weapon.cpp" />
+    <ClCompile Include="WishPiX\Menu\menu.cpp" />
+    <ClCompile Include="WishPiX\Prefs\prefline.cpp" />
+    <ClCompile Include="WishPiX\Prefs\prefs.cpp" />
+    <ClCompile Include="WishPiX\ResourceManager\resmgr.cpp" />
+    <ClCompile Include="WishPiX\Spry\spry.cpp" />
+    <ClCompile Include="yatime.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="alpha.h" />
+    <ClInclude Include="AlphaAnimType.h" />
+    <ClInclude Include="alphablitforpostal.h" />
+    <ClInclude Include="Anim3D.h" />
+    <ClInclude Include="AnimThing.h" />
+    <ClInclude Include="Average.h" />
+    <ClInclude Include="ball.h" />
+    <ClInclude Include="band.h" />
+    <ClInclude Include="barrel.h" />
+    <ClInclude Include="bouy.h" />
+    <ClInclude Include="BufQ.h" />
+    <ClInclude Include="bulletFest.h" />
+    <ClInclude Include="camera.h" />
+    <ClInclude Include="CapFlag_Gskirts.h" />
+    <ClInclude Include="character.h" />
+    <ClInclude Include="chunk.h" />
+    <ClInclude Include="collision.h" />
+    <ClInclude Include="CompileOptions.h" />
+    <ClInclude Include="crawler.h" />
+    <ClInclude Include="credits.h" />
+    <ClInclude Include="CtrlBuf.h" />
+    <ClInclude Include="cutscene.h" />
+    <ClInclude Include="deathWad.h" />
+    <ClInclude Include="demon.h" />
+    <ClInclude Include="dispenser.h" />
+    <ClInclude Include="doofus.h" />
+    <ClInclude Include="dude.h" />
+    <ClInclude Include="Econsite.h" />
+    <ClInclude Include="encrypt.h" />
+    <ClInclude Include="Eskirts.h" />
+    <ClInclude Include="explode.h" />
+    <ClInclude Include="fire.h" />
+    <ClInclude Include="fireball.h" />
+    <ClInclude Include="firebomb.h" />
+    <ClInclude Include="flag.h" />
+    <ClInclude Include="flagbase.h" />
+    <ClInclude Include="game.h" />
+    <ClInclude Include="gameedit.h" />
+    <ClInclude Include="GameSettings.h" />
+    <ClInclude Include="Gconsite.h" />
+    <ClInclude Include="goaltimer.h" />
+    <ClInclude Include="Goal_Gskirts.h" />
+    <ClInclude Include="grenade.h" />
+    <ClInclude Include="grip.h" />
+    <ClInclude Include="Hconsite.h" />
+    <ClInclude Include="heatseeker.h" />
+    <ClInclude Include="hood.h" />
+    <ClInclude Include="Hskirts.h" />
+    <ClInclude Include="IdBank.h" />
+    <ClInclude Include="input.h" />
+    <ClInclude Include="InputSettings.h" />
+    <ClInclude Include="InputSettingsDlg.h" />
+    <ClInclude Include="item3d.h" />
+    <ClInclude Include="keys.h" />
+    <ClInclude Include="localize.h" />
+    <ClInclude Include="Log.h" />
+    <ClInclude Include="logtab.h" />
+    <ClInclude Include="main.h" />
+    <ClInclude Include="Mconsite.h" />
+    <ClInclude Include="MemFileFest.h" />
+    <ClInclude Include="menus.h" />
+    <ClInclude Include="MenuSettings.h" />
+    <ClInclude Include="MenuTrans.h" />
+    <ClInclude Include="message.h" />
+    <ClInclude Include="mine.h" />
+    <ClInclude Include="Mpskirts.h" />
+    <ClInclude Include="Mskirts.h" />
+    <ClInclude Include="napalm.h" />
+    <ClInclude Include="navnet.h" />
+    <ClInclude Include="net.h" />
+    <ClInclude Include="netbrowse.h" />
+    <ClInclude Include="netclient.h" />
+    <ClInclude Include="NetDlg.h" />
+    <ClInclude Include="NetInput.h" />
+    <ClInclude Include="netmsgr.h" />
+    <ClInclude Include="netserver.h" />
+    <ClInclude Include="organ.h" />
+    <ClInclude Include="ostrich.h" />
+    <ClInclude Include="Pconsite.h" />
+    <ClInclude Include="person.h" />
+    <ClInclude Include="personatorium.h" />
+    <ClInclude Include="play.h" />
+    <ClInclude Include="PostalAttrib.h" />
+    <ClInclude Include="PostalPrefix.h" />
+    <ClInclude Include="PostalPrefixD.h" />
+    <ClInclude Include="PostalPrefixFrench.h" />
+    <ClInclude Include="PostalPrefixFrenchD.h" />
+    <ClInclude Include="PostalPrefixGerman.h" />
+    <ClInclude Include="PostalPrefixGermanD.h" />
+    <ClInclude Include="PostalPrefixUK.h" />
+    <ClInclude Include="PostalPrefixUKD.h" />
+    <ClInclude Include="PostalPrefixUS.h" />
+    <ClInclude Include="PostalPrefixUSD.h" />
+    <ClInclude Include="PowerUp.h" />
+    <ClInclude Include="ProtoBSDIP.h" />
+    <ClInclude Include="pylon.h" />
+    <ClInclude Include="reality.h" />
+    <ClInclude Include="realm.h" />
+    <ClInclude Include="rocket.h" />
+    <ClInclude Include="RSPiXPrefix.h" />
+    <ClInclude Include="RSPiXPrefixD.h" />
+    <ClInclude Include="RSPiX\Inc\RSPiX.h" />
+    <ClInclude Include="RSPiX\Inc\RSPiXUnix.h" />
+    <ClInclude Include="RSPiX\Src\BLUE\Blue.h" />
+    <ClInclude Include="RSPiX\Src\BLUE\System.h" />
+    <ClInclude Include="RSPiX\Src\BLUE\unix\UnixBlue.h" />
+    <ClInclude Include="RSPiX\Src\BLUE\unix\UnixBlueKeys.h" />
+    <ClInclude Include="RSPiX\Src\BLUE\unix\UnixSystem.h" />
+    <ClInclude Include="RSPiX\Src\CYAN\cyan.h" />
+    <ClInclude Include="RSPiX\Src\CYAN\Unix\UnixCyan.h" />
+    <ClInclude Include="RSPiX\Src\GREEN\3D\pipeline.h" />
+    <ClInclude Include="RSPiX\Src\GREEN\3D\render.h" />
+    <ClInclude Include="RSPiX\Src\GREEN\3D\types3d.h" />
+    <ClInclude Include="RSPiX\Src\GREEN\3D\user3d.h" />
+    <ClInclude Include="RSPiX\Src\GREEN\3D\zbuffer.h" />
+    <ClInclude Include="RSPiX\Src\GREEN\BLiT\alphablit.h" />
+    <ClInclude Include="RSPiX\Src\GREEN\BLiT\BLIT.H" />
+    <ClInclude Include="RSPiX\Src\GREEN\BLiT\Cfnt.h" />
+    <ClInclude Include="RSPiX\Src\GREEN\BLiT\RPrint.h" />
+    <ClInclude Include="RSPiX\Src\GREEN\BLiT\_BlitInt.H" />
+    <ClInclude Include="RSPiX\Src\GREEN\Hot\hot.h" />
+    <ClInclude Include="RSPiX\Src\GREEN\Image\Image.h" />
+    <ClInclude Include="RSPiX\Src\GREEN\Image\Imagecon.h" />
+    <ClInclude Include="RSPiX\Src\GREEN\Image\ImageFile.h" />
+    <ClInclude Include="RSPiX\Src\GREEN\Image\pal.h" />
+    <ClInclude Include="RSPiX\Src\GREEN\Image\PalFile.h" />
+    <ClInclude Include="RSPiX\Src\GREEN\Image\SpecialTyp.h" />
+    <ClInclude Include="RSPiX\Src\GREEN\InputEvent\InputEvent.h" />
+    <ClInclude Include="RSPiX\Src\GREEN\Mix\mix.h" />
+    <ClInclude Include="RSPiX\Src\GREEN\Mix\MixBuf.h" />
+    <ClInclude Include="RSPiX\Src\GREEN\Sample\sample.h" />
+    <ClInclude Include="RSPiX\Src\GREEN\SndFx\SndFx.h" />
+    <ClInclude Include="RSPiX\Src\GREEN\Snd\snd.h" />
+    <ClInclude Include="RSPiX\Src\GREEN\Task\task.h" />
+    <ClInclude Include="RSPiX\Src\ORANGE\Attribute\attribute.h" />
+    <ClInclude Include="RSPiX\Src\ORANGE\Channel\channel.h" />
+    <ClInclude Include="RSPiX\Src\ORANGE\color\colormatch.h" />
+    <ClInclude Include="RSPiX\Src\ORANGE\color\dithermatch.h" />
+    <ClInclude Include="RSPiX\Src\ORANGE\DirtRect\DirtRect.h" />
+    <ClInclude Include="RSPiX\Src\ORANGE\File\file.h" />
+    <ClInclude Include="RSPiX\Src\ORANGE\GameLib\ANIMSPRT.H" />
+    <ClInclude Include="RSPiX\Src\ORANGE\GameLib\Region.h" />
+    <ClInclude Include="RSPiX\Src\ORANGE\GameLib\Shapes.h" />
+    <ClInclude Include="RSPiX\Src\ORANGE\GameLib\SPRITE.H" />
+    <ClInclude Include="RSPiX\Src\ORANGE\GUI\btn.h" />
+    <ClInclude Include="RSPiX\Src\ORANGE\GUI\dlg.h" />
+    <ClInclude Include="RSPiX\Src\ORANGE\GUI\edit.h" />
+    <ClInclude Include="RSPiX\Src\ORANGE\GUI\Frame.h" />
+    <ClInclude Include="RSPiX\Src\ORANGE\GUI\guiItem.h" />
+    <ClInclude Include="RSPiX\Src\ORANGE\GUI\ListBox.h" />
+    <ClInclude Include="RSPiX\Src\ORANGE\GUI\ListContents.h" />
+    <ClInclude Include="RSPiX\Src\ORANGE\GUI\MultiBtn.h" />
+    <ClInclude Include="RSPiX\Src\ORANGE\GUI\ProcessGui.h" />
+    <ClInclude Include="RSPiX\Src\ORANGE\GUI\PushBtn.h" />
+    <ClInclude Include="RSPiX\Src\ORANGE\GUI\scrollbar.h" />
+    <ClInclude Include="RSPiX\Src\ORANGE\GUI\txt.h" />
+    <ClInclude Include="RSPiX\Src\ORANGE\IFF\iff.h" />
+    <ClInclude Include="RSPiX\Src\ORANGE\ImageTools\lasso.h" />
+    <ClInclude Include="RSPiX\Src\ORANGE\Laymage\laymage.h" />
+    <ClInclude Include="RSPiX\Src\ORANGE\Meter\meter.h" />
+    <ClInclude Include="RSPiX\Src\ORANGE\MsgBox\MsgBox.h" />
+    <ClInclude Include="RSPiX\Src\ORANGE\MultiGrid\MultiGrid.h" />
+    <ClInclude Include="RSPiX\Src\ORANGE\MultiGrid\MultiGridIndirect.h" />
+    <ClInclude Include="RSPiX\Src\ORANGE\Parse\SimpleBatch.h" />
+    <ClInclude Include="RSPiX\Src\ORANGE\QuickMath\FixedPoint.h" />
+    <ClInclude Include="RSPiX\Src\ORANGE\QuickMath\Fractions.h" />
+    <ClInclude Include="RSPiX\Src\ORANGE\QuickMath\QuickMath.h" />
+    <ClInclude Include="RSPiX\Src\ORANGE\QuickMath\VectorMath.h" />
+    <ClInclude Include="RSPiX\Src\ORANGE\RString\rstring.h" />
+    <ClInclude Include="RSPiX\Src\ORANGE\str\str.h" />
+    <ClInclude Include="SampleMaster.h" />
+    <ClInclude Include="scene.h" />
+    <ClInclude Include="score.h" />
+    <ClInclude Include="sentry.h" />
+    <ClInclude Include="settings.h" />
+    <ClInclude Include="smash.h" />
+    <ClInclude Include="SndRelay.h" />
+    <ClInclude Include="socket.h" />
+    <ClInclude Include="SoundThing.h" />
+    <ClInclude Include="sprites.h" />
+    <ClInclude Include="StockPile.h" />
+    <ClInclude Include="TexEdit.h" />
+    <ClInclude Include="thing.h" />
+    <ClInclude Include="Thing3d.h" />
+    <ClInclude Include="title.h" />
+    <ClInclude Include="toolbar.h" />
+    <ClInclude Include="trigger.h" />
+    <ClInclude Include="TriggerRegions.h" />
+    <ClInclude Include="TriggerRgn.h" />
+    <ClInclude Include="update.h" />
+    <ClInclude Include="warp.h" />
+    <ClInclude Include="weapon.h" />
+    <ClInclude Include="WishPiX\Menu\menu.h" />
+    <ClInclude Include="WishPiX\Prefs\prefline.h" />
+    <ClInclude Include="WishPiX\Prefs\prefs.h" />
+    <ClInclude Include="WishPiX\ResourceManager\resmgr.h" />
+    <ClInclude Include="WishPiX\Spry\spry.h" />
+    <ClInclude Include="w_dirent.h" />
+    <ClInclude Include="yatime.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="RSPiX\Src\BLUE\unix\Bjoy.cpp.orig" />
+    <None Include="RSPiX\Src\BLUE\unix\Bmouse.cpp.orig" />
+    <None Include="RSPiX\Src\BLUE\unix\UnixBlue.h.orig" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

@@ -1126,7 +1126,7 @@ bool demoCompat = false; //Set in Play.cpp
 //#endif
 
 #if defined(ALLOW_TWINSTICK)
-void GetDudeVelocity(double* d_Velocity, double* d_Angle);
+extern void GetDudeVelocity(double* d_Velocity, double* d_Angle);
 extern bool GetDudeFireAngle(double* d_Angle);
 #endif
 
@@ -1642,6 +1642,8 @@ CDude::CDude(CRealm* pRealm)
 	// assigned dude numbers will start at 0.
 	ASSERT(m_pRealm->m_asClassNumThings[CDudeID] > 0);
 	m_sDudeNum = m_pRealm->m_asClassNumThings[CDudeID] - 1;
+	m_sDeltaRot = 0;
+
 	}
 
 ////////////////////////////////////////////////////////////////////////////////

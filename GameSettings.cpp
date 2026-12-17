@@ -338,7 +338,9 @@ int16_t CGameSettings::LoadPrefs(
 #if defined(PANDORA) || defined(ODROID) || defined(SWITCH)
 	strcpy(m_pszCDPath, ".");
 #endif
-
+#ifdef __XBOX_360__
+	strcpy(m_pszCDPath, "game:\\");
+#endif
 	sResult = (strlen(m_pszCDPath) + 1) <= RSP_MAX_PATH ? 0 : -1;
 	if (sResult == 0)
 		sResult = CorrectifyBasePath(m_pszCDPath, sizeof(m_pszCDPath));
@@ -348,6 +350,9 @@ int16_t CGameSettings::LoadPrefs(
 	pPrefs->GetVal("Paths", "HD", "", m_pszHDPath);
 #if defined(PANDORA) || defined(ODROID) || defined(SWITCH)
 	strcpy(m_pszHDPath, ".");
+#endif
+#ifdef __XBOX_360__
+	strcpy(m_pszHDPath, "game:\\");
 #endif
 	sResult = (strlen(m_pszHDPath) + 1) <= RSP_MAX_PATH ? 0 : -1;
 	if (sResult == 0)
@@ -359,6 +364,9 @@ int16_t CGameSettings::LoadPrefs(
 #if defined(PANDORA) || defined(ODROID) || defined(SWITCH)
 	strcpy(m_pszVDPath, ".");
 #endif
+#ifdef __XBOX_360__
+	strcpy(m_pszVDPath, "game:\\");
+#endif
 	sResult = (strlen(m_pszVDPath) + 1) <= RSP_MAX_PATH ? 0 : -1;
 	if (sResult == 0)
 		sResult = CorrectifyBasePath(m_pszVDPath, sizeof(m_pszVDPath));
@@ -368,6 +376,9 @@ int16_t CGameSettings::LoadPrefs(
 	pPrefs->GetVal("Paths", "Sound", "", m_pszSoundPath);
 #if defined(PANDORA) || defined(ODROID) || defined(SWITCH)
 	strcpy(m_pszSoundPath, ".");
+#endif
+#ifdef __XBOX_360__
+	strcpy(m_pszSoundPath, "game:\\");
 #endif
 	sResult = (strlen(m_pszSoundPath) + 1) <= RSP_MAX_PATH ? 0 : -1;
 	if (sResult == 0)
@@ -379,6 +390,9 @@ int16_t CGameSettings::LoadPrefs(
 #if defined(PANDORA) || defined(ODROID) || defined(SWITCH)
 	strcpy(m_pszGamePath, ".");
 #endif
+#ifdef __XBOX_360__
+	strcpy(m_pszGamePath, "game:\\");
+#endif
 	sResult = (strlen(m_pszGamePath) + 1) <= RSP_MAX_PATH ? 0 : -1;
 	if (sResult == 0)
 		sResult = CorrectifyBasePath(m_pszGamePath, sizeof(m_pszGamePath));
@@ -388,6 +402,9 @@ int16_t CGameSettings::LoadPrefs(
 	pPrefs->GetVal("Paths", "Hoods", "", m_pszHoodsPath);
 #if defined(PANDORA) || defined(ODROID) || defined(SWITCH)
 	strcpy(m_pszHoodsPath, ".");
+#endif
+#ifdef __XBOX_360__
+	strcpy(m_pszHoodsPath, "game:\\");
 #endif
 	sResult = (strlen(m_pszHoodsPath) + 1) <= RSP_MAX_PATH ? 0 : -1;
 	if (sResult == 0)
@@ -414,8 +431,12 @@ int16_t CGameSettings::LoadPrefs(
 		rspMsgBox(RSP_MB_ICN_STOP | RSP_MB_BUT_OK, g_pszCriticalErrorTitle, g_pszBadPath_s_s, "File", "Realms");
 		}
 		
-		
+#ifdef __XBOX_360__
+	strcpy(m_pszRealmPrefsFile,"res\\levels\\Postal Plus realms.ini");
+#else
 	strcpy(m_pszRealmPrefsFile,"./res/levels/Postal Plus realms.ini");
+#endif
+
 
 	pPrefs->GetVal("Game", "RecentDifficulty", m_sDifficulty, &m_sDifficulty);
 	if (m_sDifficulty < 0)

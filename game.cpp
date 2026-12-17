@@ -4641,8 +4641,10 @@ int16_t CorrectifyBasePath(								// Returns 0 if successfull, non-zero otherwi
 	int16_t sResult = 0;
 
 
-#ifdef SWITCH
+#if defined(SWITCH)
 	strcpy(pszBasePath,"./");
+#elif defined(__XBOX_360__)
+	strcpy(pszBasePath,"game:\\"); 
 #else
 	// Make sure they aren't passing an empty string, which should be be left alone
 	if (strlen(pszBasePath) > 0)

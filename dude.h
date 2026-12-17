@@ -505,7 +505,7 @@ class CDude : public CCharacter
 		double          m_dMousePosY;
 
 		//Workaround for mutiplayer (mouse)
-		int16_t m_sDeltaRot = 0;
+		int16_t m_sDeltaRot;
 
 	protected:
 

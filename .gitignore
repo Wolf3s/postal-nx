@@ -5,3 +5,11 @@
 *.nro
 *.nacp
 *.elf
+*build
+*Debug
+*Release
+*.user
+*.suo
+*.sdf
+/ipch
+*.opensdf

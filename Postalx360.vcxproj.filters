@@ -1,0 +1,817 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="score.cpp" />
+    <ClCompile Include="sentry.cpp" />
+    <ClCompile Include="settings.cpp" />
+    <ClCompile Include="smash.cpp" />
+    <ClCompile Include="SndRelay.cpp" />
+    <ClCompile Include="socket.cpp" />
+    <ClCompile Include="SoundThing.cpp" />
+    <ClCompile Include="StockPile.cpp" />
+    <ClCompile Include="TexEdit.cpp" />
+    <ClCompile Include="thing.cpp" />
+    <ClCompile Include="Thing3d.cpp" />
+    <ClCompile Include="title.cpp" />
+    <ClCompile Include="toolbar.cpp" />
+    <ClCompile Include="trigger.cpp" />
+    <ClCompile Include="TriggerRegions.cpp" />
+    <ClCompile Include="update.cpp" />
+    <ClCompile Include="warp.cpp" />
+    <ClCompile Include="weapon.cpp" />
+    <ClCompile Include="yatime.cpp" />
+    <ClCompile Include="aivars.cpp" />
+    <ClCompile Include="alpha.cpp" />
+    <ClCompile Include="alphablitforpostal.cpp" />
+    <ClCompile Include="Anim3D.cpp" />
+    <ClCompile Include="AnimThing.cpp" />
+    <ClCompile Include="ball.cpp" />
+    <ClCompile Include="band.cpp" />
+    <ClCompile Include="barrel.cpp" />
+    <ClCompile Include="bouy.cpp" />
+    <ClCompile Include="BufQ.cpp" />
+    <ClCompile Include="bulletFest.cpp" />
+    <ClCompile Include="camera.cpp" />
+    <ClCompile Include="character.cpp" />
+    <ClCompile Include="chunk.cpp" />
+    <ClCompile Include="crawler.cpp" />
+    <ClCompile Include="credits.cpp" />
+    <ClCompile Include="cutscene.cpp" />
+    <ClCompile Include="deathWad.cpp" />
+    <ClCompile Include="demon.cpp" />
+    <ClCompile Include="dispenser.cpp" />
+    <ClCompile Include="doofus.cpp" />
+    <ClCompile Include="dude.cpp" />
+    <ClCompile Include="encrypt.cpp" />
+    <ClCompile Include="explode.cpp" />
+    <ClCompile Include="fire.cpp" />
+    <ClCompile Include="fireball.cpp" />
+    <ClCompile Include="firebomb.cpp" />
+    <ClCompile Include="flag.cpp" />
+    <ClCompile Include="flagbase.cpp" />
+    <ClCompile Include="game.cpp" />
+    <ClCompile Include="gameedit.cpp" />
+    <ClCompile Include="GameSettings.cpp" />
+    <ClCompile Include="goaltimer.cpp" />
+    <ClCompile Include="grenade.cpp" />
+    <ClCompile Include="grip.cpp" />
+    <ClCompile Include="heatseeker.cpp" />
+    <ClCompile Include="hood.cpp" />
+    <ClCompile Include="IdBank.cpp" />
+    <ClCompile Include="input.cpp" />
+    <ClCompile Include="InputSettings.cpp" />
+    <ClCompile Include="InputSettingsDlg.cpp" />
+    <ClCompile Include="item3d.cpp" />
+    <ClCompile Include="keys.cpp" />
+    <ClCompile Include="localize.cpp" />
+    <ClCompile Include="Log.cpp" />
+    <ClCompile Include="logtab.cpp" />
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="malphagen.cpp" />
+    <ClCompile Include="MemFileFest.cpp" />
+    <ClCompile Include="menus.cpp" />
+    <ClCompile Include="MenuSettings.cpp" />
+    <ClCompile Include="MenuTrans.cpp" />
+    <ClCompile Include="mine.cpp" />
+    <ClCompile Include="napalm.cpp" />
+    <ClCompile Include="navnet.cpp" />
+    <ClCompile Include="net.cpp" />
+    <ClCompile Include="NetBrowse.cpp" />
+    <ClCompile Include="NetClient.cpp" />
+    <ClCompile Include="NetDlg.cpp" />
+    <ClCompile Include="netmsgr.cpp" />
+    <ClCompile Include="NetServer.cpp" />
+    <ClCompile Include="organ.cpp" />
+    <ClCompile Include="ostrich.cpp" />
+    <ClCompile Include="person.cpp" />
+    <ClCompile Include="Personatorium.cpp" />
+    <ClCompile Include="play.cpp" />
+    <ClCompile Include="PowerUp.cpp" />
+    <ClCompile Include="ProtoBSDIP.cpp" />
+    <ClCompile Include="pylon.cpp" />
+    <ClCompile Include="realm.cpp" />
+    <ClCompile Include="rocket.cpp" />
+    <ClCompile Include="RSPiX.cpp" />
+    <ClCompile Include="SampleMaster.cpp" />
+    <ClCompile Include="scene.cpp" />
+    <ClCompile Include="RSPiX\Src\BLUE\unix\Bsound.cpp">
+      <Filter>RSPix\Src\BLUE\unix</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\BLUE\unix\Btime.cpp">
+      <Filter>RSPix\Src\BLUE\unix</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\BLUE\unix\Bdebug.cpp">
+      <Filter>RSPix\Src\BLUE\unix</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\BLUE\unix\Bdisp.cpp">
+      <Filter>RSPix\Src\BLUE\unix</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\BLUE\unix\Bjoy.cpp">
+      <Filter>RSPix\Src\BLUE\unix</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\BLUE\unix\Bkey.cpp">
+      <Filter>RSPix\Src\BLUE\unix</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\BLUE\unix\Bmain.cpp">
+      <Filter>RSPix\Src\BLUE\unix</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\BLUE\unix\Bmouse.cpp">
+      <Filter>RSPix\Src\BLUE\unix</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\GREEN\Hot\hot.cpp">
+      <Filter>RSPix\Src\GREEN\Hot</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\GREEN\Image\Image.cpp">
+      <Filter>RSPix\Src\GREEN\Image</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\GREEN\Image\Imagecon.cpp">
+      <Filter>RSPix\Src\GREEN\Image</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\GREEN\Image\ImageFile.cpp">
+      <Filter>RSPix\Src\GREEN\Image</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\GREEN\Sample\sample.cpp">
+      <Filter>RSPix\Src\GREEN\Sample</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\GREEN\Snd\snd.cpp">
+      <Filter>RSPix\Src\GREEN\Snd</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\GREEN\SndFx\SndFx.cpp">
+      <Filter>RSPix\Src\GREEN\SndFx</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\GREEN\3D\render.cpp">
+      <Filter>RSPix\Src\GREEN\3D</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\GREEN\3D\types3d.cpp">
+      <Filter>RSPix\Src\GREEN\3D</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\GREEN\3D\zbuffer.cpp">
+      <Filter>RSPix\Src\GREEN\3D</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\GREEN\3D\pipeline.cpp">
+      <Filter>RSPix\Src\GREEN\3D</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\GREEN\Task\task.cpp">
+      <Filter>RSPix\Src\GREEN\Task</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\GREEN\BLiT\Fspr1.cpp">
+      <Filter>RSPix\Src\GREEN\BLiT</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\GREEN\BLiT\FSPR8.cpp">
+      <Filter>RSPix\Src\GREEN\BLiT</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\GREEN\BLiT\line.cpp">
+      <Filter>RSPix\Src\GREEN\BLiT</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\GREEN\BLiT\mono.cpp">
+      <Filter>RSPix\Src\GREEN\BLiT</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\GREEN\BLiT\Rotate96.cpp">
+      <Filter>RSPix\Src\GREEN\BLiT</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\GREEN\BLiT\RPrint.cpp">
+      <Filter>RSPix\Src\GREEN\BLiT</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\GREEN\BLiT\ScaleFlat.cpp">
+      <Filter>RSPix\Src\GREEN\BLiT</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\GREEN\BLiT\alphablit.cpp">
+      <Filter>RSPix\Src\GREEN\BLiT</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\GREEN\BLiT\BLIT.cpp">
+      <Filter>RSPix\Src\GREEN\BLiT</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\GREEN\BLiT\BLITINIT.cpp">
+      <Filter>RSPix\Src\GREEN\BLiT</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\GREEN\BLiT\BLiTT.cpp">
+      <Filter>RSPix\Src\GREEN\BLiT</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\GREEN\BLiT\CFNT.cpp">
+      <Filter>RSPix\Src\GREEN\BLiT</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\ORANGE\Attribute\attribute.cpp">
+      <Filter>RSPix\Src\ORANGE\Attribute</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\ORANGE\Channel\channel.cpp">
+      <Filter>RSPix\Src\ORANGE\Channel</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\ORANGE\color\colormatch.cpp">
+      <Filter>RSPix\Src\ORANGE\color</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\ORANGE\color\dithermatch.cpp">
+      <Filter>RSPix\Src\ORANGE\color</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\ORANGE\File\file.cpp">
+      <Filter>RSPix\Src\ORANGE\File</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\ORANGE\GameLib\ANIMSPRT.cpp">
+      <Filter>RSPix\Src\ORANGE\GameLib</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\ORANGE\GameLib\Region.cpp">
+      <Filter>RSPix\Src\ORANGE\GameLib</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\ORANGE\GameLib\SHAPES.cpp">
+      <Filter>RSPix\Src\ORANGE\GameLib</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\ORANGE\GameLib\SPRITE.cpp">
+      <Filter>RSPix\Src\ORANGE\GameLib</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\ORANGE\GUI\PushBtn.cpp">
+      <Filter>RSPix\Src\ORANGE\GUI</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\ORANGE\GUI\scrollbar.cpp">
+      <Filter>RSPix\Src\ORANGE\GUI</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\ORANGE\GUI\txt.cpp">
+      <Filter>RSPix\Src\ORANGE\GUI</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\ORANGE\GUI\btn.cpp">
+      <Filter>RSPix\Src\ORANGE\GUI</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\ORANGE\GUI\dlg.cpp">
+      <Filter>RSPix\Src\ORANGE\GUI</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\ORANGE\GUI\edit.cpp">
+      <Filter>RSPix\Src\ORANGE\GUI</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\ORANGE\GUI\guiItem.cpp">
+      <Filter>RSPix\Src\ORANGE\GUI</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\ORANGE\GUI\ListBox.cpp">
+      <Filter>RSPix\Src\ORANGE\GUI</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\ORANGE\GUI\ListContents.cpp">
+      <Filter>RSPix\Src\ORANGE\GUI</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\ORANGE\GUI\MultiBtn.cpp">
+      <Filter>RSPix\Src\ORANGE\GUI</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\ORANGE\GUI\ProcessGui.cpp">
+      <Filter>RSPix\Src\ORANGE\GUI</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\ORANGE\IFF\iff.cpp">
+      <Filter>RSPix\Src\ORANGE\IFF</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\ORANGE\ImageTools\lasso.cpp">
+      <Filter>RSPix\Src\ORANGE\ImageTools</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\ORANGE\Laymage\laymage.cpp">
+      <Filter>RSPix\Src\ORANGE\Laymage</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\ORANGE\Meter\meter.cpp">
+      <Filter>RSPix\Src\ORANGE\Meter</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\ORANGE\MsgBox\MsgBox.cpp">
+      <Filter>RSPix\Src\ORANGE\MsgBox</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\ORANGE\MultiGrid\MultiGridIndirect.cpp">
+      <Filter>RSPix\Src\ORANGE\MultiGrid</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\ORANGE\MultiGrid\MultiGrid.cpp">
+      <Filter>RSPix\Src\ORANGE\MultiGrid</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\ORANGE\Parse\SimpleBatch.cpp">
+      <Filter>RSPix\Src\ORANGE\Parse</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\ORANGE\QuickMath\QuickMath.cpp">
+      <Filter>RSPix\Src\ORANGE\QuickMath</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\ORANGE\QuickMath\FixedPoint.cpp">
+      <Filter>RSPix\Src\ORANGE\QuickMath</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\ORANGE\RString\rstring.cpp">
+      <Filter>RSPix\Src\ORANGE\RString</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\ORANGE\str\str.cpp">
+      <Filter>RSPix\Src\ORANGE\str</Filter>
+    </ClCompile>
+    <ClCompile Include="WishPiX\Menu\menu.cpp">
+      <Filter>WishPiX\Menu</Filter>
+    </ClCompile>
+    <ClCompile Include="WishPiX\Prefs\prefs.cpp">
+      <Filter>WishPiX\Prefs</Filter>
+    </ClCompile>
+    <ClCompile Include="WishPiX\Prefs\prefline.cpp">
+      <Filter>WishPiX\Prefs</Filter>
+    </ClCompile>
+    <ClCompile Include="WishPiX\ResourceManager\resmgr.cpp">
+      <Filter>ResourceManager</Filter>
+    </ClCompile>
+    <ClCompile Include="WishPiX\Spry\spry.cpp">
+      <Filter>WishPiX\Spry</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\GREEN\Mix\mix.cpp">
+      <Filter>RSPix\Src\GREEN\Mix</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\GREEN\Mix\MixBuf.cpp">
+      <Filter>RSPix\Src\GREEN\Mix</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\ORANGE\DirtRect\DirtRect.cpp">
+      <Filter>RSPix\Src\ORANGE\DirtRect</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\CYAN\Unix\uPath.cpp">
+      <Filter>RSPix\Src\CYAN\Unix</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\CYAN\Unix\uColors.cpp">
+      <Filter>RSPix\Src\CYAN\Unix</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\CYAN\Unix\uDialog.cpp">
+      <Filter>RSPix\Src\CYAN\Unix</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\GREEN\Image\pal.cpp">
+      <Filter>RSPix\Src\GREEN\Image</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\GREEN\Image\PalFile.cpp">
+      <Filter>RSPix\Src\GREEN\Image</Filter>
+    </ClCompile>
+    <ClCompile Include="RSPiX\Src\GREEN\InputEvent\InputEvent.cpp">
+      <Filter>RSPix\Src\GREEN\InputEvent</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="alpha.h" />
+    <ClInclude Include="AlphaAnimType.h" />
+    <ClInclude Include="alphablitforpostal.h" />
+    <ClInclude Include="Anim3D.h" />
+    <ClInclude Include="AnimThing.h" />
+    <ClInclude Include="Average.h" />
+    <ClInclude Include="ball.h" />
+    <ClInclude Include="band.h" />
+    <ClInclude Include="barrel.h" />
+    <ClInclude Include="bouy.h" />
+    <ClInclude Include="BufQ.h" />
+    <ClInclude Include="bulletFest.h" />
+    <ClInclude Include="camera.h" />
+    <ClInclude Include="CapFlag_Gskirts.h" />
+    <ClInclude Include="character.h" />
+    <ClInclude Include="chunk.h" />
+    <ClInclude Include="collision.h" />
+    <ClInclude Include="CompileOptions.h" />
+    <ClInclude Include="crawler.h" />
+    <ClInclude Include="credits.h" />
+    <ClInclude Include="CtrlBuf.h" />
+    <ClInclude Include="cutscene.h" />
+    <ClInclude Include="deathWad.h" />
+    <ClInclude Include="demon.h" />
+    <ClInclude Include="dispenser.h" />
+    <ClInclude Include="doofus.h" />
+    <ClInclude Include="dude.h" />
+    <ClInclude Include="Econsite.h" />
+    <ClInclude Include="encrypt.h" />
+    <ClInclude Include="Eskirts.h" />
+    <ClInclude Include="explode.h" />
+    <ClInclude Include="fire.h" />
+    <ClInclude Include="fireball.h" />
+    <ClInclude Include="firebomb.h" />
+    <ClInclude Include="flag.h" />
+    <ClInclude Include="flagbase.h" />
+    <ClInclude Include="game.h" />
+    <ClInclude Include="gameedit.h" />
+    <ClInclude Include="GameSettings.h" />
+    <ClInclude Include="Gconsite.h" />
+    <ClInclude Include="Goal_Gskirts.h" />
+    <ClInclude Include="goaltimer.h" />
+    <ClInclude Include="grenade.h" />
+    <ClInclude Include="grip.h" />
+    <ClInclude Include="Hconsite.h" />
+    <ClInclude Include="heatseeker.h" />
+    <ClInclude Include="hood.h" />
+    <ClInclude Include="Hskirts.h" />
+    <ClInclude Include="IdBank.h" />
+    <ClInclude Include="input.h" />
+    <ClInclude Include="InputSettings.h" />
+    <ClInclude Include="InputSettingsDlg.h" />
+    <ClInclude Include="item3d.h" />
+    <ClInclude Include="keys.h" />
+    <ClInclude Include="localize.h" />
+    <ClInclude Include="Log.h" />
+    <ClInclude Include="logtab.h" />
+    <ClInclude Include="main.h" />
+    <ClInclude Include="Mconsite.h" />
+    <ClInclude Include="MemFileFest.h" />
+    <ClInclude Include="menus.h" />
+    <ClInclude Include="MenuSettings.h" />
+    <ClInclude Include="MenuTrans.h" />
+    <ClInclude Include="message.h" />
+    <ClInclude Include="mine.h" />
+    <ClInclude Include="Mpskirts.h" />
+    <ClInclude Include="Mskirts.h" />
+    <ClInclude Include="napalm.h" />
+    <ClInclude Include="navnet.h" />
+    <ClInclude Include="net.h" />
+    <ClInclude Include="netbrowse.h" />
+    <ClInclude Include="netclient.h" />
+    <ClInclude Include="NetDlg.h" />
+    <ClInclude Include="NetInput.h" />
+    <ClInclude Include="netmsgr.h" />
+    <ClInclude Include="netserver.h" />
+    <ClInclude Include="organ.h" />
+    <ClInclude Include="ostrich.h" />
+    <ClInclude Include="Pconsite.h" />
+    <ClInclude Include="person.h" />
+    <ClInclude Include="personatorium.h" />
+    <ClInclude Include="play.h" />
+    <ClInclude Include="PostalAttrib.h" />
+    <ClInclude Include="PostalPrefix.h" />
+    <ClInclude Include="PostalPrefixD.h" />
+    <ClInclude Include="PostalPrefixFrench.h" />
+    <ClInclude Include="PostalPrefixFrenchD.h" />
+    <ClInclude Include="PostalPrefixGerman.h" />
+    <ClInclude Include="PostalPrefixGermanD.h" />
+    <ClInclude Include="PostalPrefixUK.h" />
+    <ClInclude Include="PostalPrefixUKD.h" />
+    <ClInclude Include="PostalPrefixUS.h" />
+    <ClInclude Include="PostalPrefixUSD.h" />
+    <ClInclude Include="PowerUp.h" />
+    <ClInclude Include="ProtoBSDIP.h" />
+    <ClInclude Include="pylon.h" />
+    <ClInclude Include="reality.h" />
+    <ClInclude Include="realm.h" />
+    <ClInclude Include="rocket.h" />
+    <ClInclude Include="RSPiXPrefix.h" />
+    <ClInclude Include="RSPiXPrefixD.h" />
+    <ClInclude Include="SampleMaster.h" />
+    <ClInclude Include="scene.h" />
+    <ClInclude Include="score.h" />
+    <ClInclude Include="sentry.h" />
+    <ClInclude Include="settings.h" />
+    <ClInclude Include="smash.h" />
+    <ClInclude Include="SndRelay.h" />
+    <ClInclude Include="socket.h" />
+    <ClInclude Include="SoundThing.h" />
+    <ClInclude Include="sprites.h" />
+    <ClInclude Include="StockPile.h" />
+    <ClInclude Include="TexEdit.h" />
+    <ClInclude Include="thing.h" />
+    <ClInclude Include="Thing3d.h" />
+    <ClInclude Include="title.h" />
+    <ClInclude Include="toolbar.h" />
+    <ClInclude Include="trigger.h" />
+    <ClInclude Include="TriggerRegions.h" />
+    <ClInclude Include="TriggerRgn.h" />
+    <ClInclude Include="update.h" />
+    <ClInclude Include="w_dirent.h" />
+    <ClInclude Include="warp.h" />
+    <ClInclude Include="weapon.h" />
+    <ClInclude Include="yatime.h" />
+    <ClInclude Include="RSPiX\Inc\RSPiX.h">
+      <Filter>RSPix\Inc</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Inc\RSPiXUnix.h">
+      <Filter>RSPix\Inc</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\BLUE\Blue.h">
+      <Filter>RSPix\Src\BLUE</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\BLUE\System.h">
+      <Filter>RSPix\Src\BLUE</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\BLUE\unix\UnixBlue.h">
+      <Filter>RSPix\Src\BLUE\unix</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\BLUE\unix\UnixBlueKeys.h">
+      <Filter>RSPix\Src\BLUE\unix</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\BLUE\unix\UnixSystem.h">
+      <Filter>RSPix\Src\BLUE\unix</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\GREEN\Hot\hot.h">
+      <Filter>RSPix\Src\GREEN\Hot</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\GREEN\Image\ImageFile.h">
+      <Filter>RSPix\Src\GREEN\Image</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\GREEN\Image\Image.h">
+      <Filter>RSPix\Src\GREEN\Image</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\GREEN\Image\Imagecon.h">
+      <Filter>RSPix\Src\GREEN\Image</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\GREEN\Sample\sample.h">
+      <Filter>RSPix\Src\GREEN\Sample</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\GREEN\Snd\snd.h">
+      <Filter>RSPix\Src\GREEN\Snd</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\GREEN\SndFx\SndFx.h">
+      <Filter>RSPix\Src\GREEN\SndFx</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\GREEN\3D\pipeline.h">
+      <Filter>RSPix\Src\GREEN\3D</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\GREEN\3D\render.h">
+      <Filter>RSPix\Src\GREEN\3D</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\GREEN\3D\types3d.h">
+      <Filter>RSPix\Src\GREEN\3D</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\GREEN\3D\user3d.h">
+      <Filter>RSPix\Src\GREEN\3D</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\GREEN\3D\zbuffer.h">
+      <Filter>RSPix\Src\GREEN\3D</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\GREEN\Task\task.h">
+      <Filter>RSPix\Src\GREEN\Task</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\GREEN\BLiT\_BlitInt.H">
+      <Filter>RSPix\Src\GREEN\BLiT</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\GREEN\BLiT\alphablit.h">
+      <Filter>RSPix\Src\GREEN\BLiT</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\GREEN\BLiT\BLIT.H">
+      <Filter>RSPix\Src\GREEN\BLiT</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\GREEN\BLiT\Cfnt.h">
+      <Filter>RSPix\Src\GREEN\BLiT</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\GREEN\BLiT\RPrint.h">
+      <Filter>RSPix\Src\GREEN\BLiT</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\ORANGE\Attribute\attribute.h">
+      <Filter>RSPix\Src\ORANGE\Attribute</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\ORANGE\Channel\channel.h">
+      <Filter>RSPix\Src\ORANGE\Channel</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\ORANGE\color\dithermatch.h">
+      <Filter>RSPix\Src\ORANGE\color</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\ORANGE\color\colormatch.h">
+      <Filter>RSPix\Src\ORANGE\color</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\ORANGE\File\file.h">
+      <Filter>RSPix\Src\ORANGE\File</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\ORANGE\GameLib\ANIMSPRT.H">
+      <Filter>RSPix\Src\ORANGE\GameLib</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\ORANGE\GameLib\SPRITE.H">
+      <Filter>RSPix\Src\ORANGE\GameLib</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\ORANGE\GameLib\Region.h">
+      <Filter>RSPix\Src\ORANGE\GameLib</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\ORANGE\GameLib\Shapes.h">
+      <Filter>RSPix\Src\ORANGE\GameLib</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\ORANGE\GUI\ProcessGui.h">
+      <Filter>RSPix\Src\ORANGE\GUI</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\ORANGE\GUI\PushBtn.h">
+      <Filter>RSPix\Src\ORANGE\GUI</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\ORANGE\GUI\scrollbar.h">
+      <Filter>RSPix\Src\ORANGE\GUI</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\ORANGE\GUI\txt.h">
+      <Filter>RSPix\Src\ORANGE\GUI</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\ORANGE\GUI\btn.h">
+      <Filter>RSPix\Src\ORANGE\GUI</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\ORANGE\GUI\dlg.h">
+      <Filter>RSPix\Src\ORANGE\GUI</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\ORANGE\GUI\edit.h">
+      <Filter>RSPix\Src\ORANGE\GUI</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\ORANGE\GUI\Frame.h">
+      <Filter>RSPix\Src\ORANGE\GUI</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\ORANGE\GUI\guiItem.h">
+      <Filter>RSPix\Src\ORANGE\GUI</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\ORANGE\GUI\ListBox.h">
+      <Filter>RSPix\Src\ORANGE\GUI</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\ORANGE\GUI\ListContents.h">
+      <Filter>RSPix\Src\ORANGE\GUI</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\ORANGE\GUI\MultiBtn.h">
+      <Filter>RSPix\Src\ORANGE\GUI</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\ORANGE\IFF\iff.h">
+      <Filter>RSPix\Src\ORANGE\IFF</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\ORANGE\ImageTools\lasso.h">
+      <Filter>RSPix\Src\ORANGE\ImageTools</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\ORANGE\Laymage\laymage.h">
+      <Filter>RSPix\Src\ORANGE\Laymage</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\ORANGE\Meter\meter.h">
+      <Filter>RSPix\Src\ORANGE\Meter</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\ORANGE\MsgBox\MsgBox.h">
+      <Filter>RSPix\Src\ORANGE\MsgBox</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\ORANGE\MultiGrid\MultiGrid.h">
+      <Filter>RSPix\Src\ORANGE\MultiGrid</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\ORANGE\MultiGrid\MultiGridIndirect.h">
+      <Filter>RSPix\Src\ORANGE\MultiGrid</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\ORANGE\Parse\SimpleBatch.h">
+      <Filter>RSPix\Src\ORANGE\Parse</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\ORANGE\QuickMath\Fractions.h">
+      <Filter>RSPix\Src\ORANGE\QuickMath</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\ORANGE\QuickMath\QuickMath.h">
+      <Filter>RSPix\Src\ORANGE\QuickMath</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\ORANGE\QuickMath\VectorMath.h">
+      <Filter>RSPix\Src\ORANGE\QuickMath</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\ORANGE\QuickMath\FixedPoint.h">
+      <Filter>RSPix\Src\ORANGE\QuickMath</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\ORANGE\RString\rstring.h">
+      <Filter>RSPix\Src\ORANGE\RString</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\ORANGE\str\str.h">
+      <Filter>RSPix\Src\ORANGE\str</Filter>
+    </ClInclude>
+    <ClInclude Include="WishPiX\Menu\menu.h">
+      <Filter>WishPiX\Menu</Filter>
+    </ClInclude>
+    <ClInclude Include="WishPiX\Prefs\prefs.h">
+      <Filter>WishPiX\Prefs</Filter>
+    </ClInclude>
+    <ClInclude Include="WishPiX\Prefs\prefline.h">
+      <Filter>WishPiX\Prefs</Filter>
+    </ClInclude>
+    <ClInclude Include="WishPiX\ResourceManager\resmgr.h">
+      <Filter>ResourceManager</Filter>
+    </ClInclude>
+    <ClInclude Include="WishPiX\Spry\spry.h">
+      <Filter>WishPiX\Spry</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\GREEN\Mix\mix.h">
+      <Filter>RSPix\Src\GREEN\Mix</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\GREEN\Mix\MixBuf.h">
+      <Filter>RSPix\Src\GREEN\Mix</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\ORANGE\DirtRect\DirtRect.h">
+      <Filter>RSPix\Src\ORANGE\DirtRect</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\CYAN\Unix\UnixCyan.h">
+      <Filter>RSPix\Src\CYAN\Unix</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\CYAN\cyan.h">
+      <Filter>RSPix\Src\CYAN</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\GREEN\Image\pal.h">
+      <Filter>RSPix\Src\GREEN\Image</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\GREEN\Image\PalFile.h">
+      <Filter>RSPix\Src\GREEN\Image</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\GREEN\Image\SpecialTyp.h">
+      <Filter>RSPix\Src\GREEN\Image</Filter>
+    </ClInclude>
+    <ClInclude Include="RSPiX\Src\GREEN\InputEvent\InputEvent.h">
+      <Filter>RSPix\Src\GREEN\InputEvent</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="RSPix">
+      <UniqueIdentifier>{741e27c1-9e56-46ee-9686-3d040528c77a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="RSPix\Inc">
+      <UniqueIdentifier>{8e426d74-9906-4442-b48b-94bbf1816af2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="RSPix\Src">
+      <UniqueIdentifier>{ef2a6b12-3d70-45c2-b973-6e7aeb7ab911}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="RSPix\Src\BLUE">
+      <UniqueIdentifier>{ecf3b589-7a68-45f8-93c7-ee381dfc810a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="RSPix\Src\BLUE\unix">
+      <UniqueIdentifier>{63fcfb81-9c6c-493c-ae8d-5c3d87964aeb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="RSPix\Src\GREEN">
+      <UniqueIdentifier>{627b0e6f-4dad-4f17-9f08-639ca6042d04}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="RSPix\Src\GREEN\Hot">
+      <UniqueIdentifier>{c9b546c8-c97f-4603-8414-d46788de6403}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="RSPix\Src\GREEN\Image">
+      <UniqueIdentifier>{064e86d7-3efd-43ee-a504-24baef9949d2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="RSPix\Src\GREEN\Sample">
+      <UniqueIdentifier>{72f4443c-c082-4313-bc5f-34a696672fdb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="RSPix\Src\GREEN\Snd">
+      <UniqueIdentifier>{faf099e8-51c5-434a-824a-f7a8d116b5b8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="RSPix\Src\GREEN\SndFx">
+      <UniqueIdentifier>{20553254-010a-4601-9998-2e3c90a3c8fe}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="RSPix\Src\GREEN\3D">
+      <UniqueIdentifier>{e735ded0-ab60-4b63-973a-b2ef9d669e55}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="RSPix\Src\GREEN\Task">
+      <UniqueIdentifier>{a3fc94fe-ece3-43a7-8b9f-4bc48497456b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="RSPix\Src\GREEN\BLiT">
+      <UniqueIdentifier>{b68b5969-8809-4160-b5d0-281a7c74230e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="RSPix\Src\ORANGE">
+      <UniqueIdentifier>{a01d06a5-1861-4f1c-a850-f7b1d4aa4266}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="RSPix\Src\ORANGE\Attribute">
+      <UniqueIdentifier>{bad7afa6-c948-4858-b603-478dc89b4139}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="RSPix\Src\ORANGE\Channel">
+      <UniqueIdentifier>{4197506c-4a23-4cdf-b247-9352e3b38645}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="RSPix\Src\ORANGE\color">
+      <UniqueIdentifier>{e9d13abc-4a12-4a34-831c-368f96ecdd78}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="RSPix\Src\ORANGE\File">
+      <UniqueIdentifier>{e87398cd-d3e2-419a-a096-293a84c1ed32}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="RSPix\Src\ORANGE\GameLib">
+      <UniqueIdentifier>{7ee0a44f-51d1-4e02-9a94-eee20c1fd27a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="RSPix\Src\ORANGE\GUI">
+      <UniqueIdentifier>{9b7c7428-9456-4dc5-9a82-fb7f6e4f1d23}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="RSPix\Src\ORANGE\IFF">
+      <UniqueIdentifier>{08ccb64c-e1fc-412a-9094-83e61cd495c9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="RSPix\Src\ORANGE\ImageTools">
+      <UniqueIdentifier>{0d6e5a79-d118-41ee-9595-7ba91dcf847b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="RSPix\Src\ORANGE\Laymage">
+      <UniqueIdentifier>{77ebf132-09e4-496c-a83f-b7f78c68adfc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="RSPix\Src\ORANGE\Meter">
+      <UniqueIdentifier>{1f19de68-a223-46f2-b259-809bf54dc216}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="RSPix\Src\ORANGE\MsgBox">
+      <UniqueIdentifier>{c796a7e4-08a1-4e02-89e8-4d7b5413f759}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="RSPix\Src\ORANGE\MultiGrid">
+      <UniqueIdentifier>{faf2a4c1-f1d1-401d-bc4a-50bb406a1b78}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="RSPix\Src\ORANGE\Parse">
+      <UniqueIdentifier>{4cdeac54-e7d8-4154-90c7-9b6b1bc7d58e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="RSPix\Src\ORANGE\QuickMath">
+      <UniqueIdentifier>{4d99e344-bafd-411b-a728-9e7b5f994bee}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="RSPix\Src\ORANGE\RString">
+      <UniqueIdentifier>{57fdcb8a-b69b-4613-b953-61f5d596be90}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="RSPix\Src\ORANGE\str">
+      <UniqueIdentifier>{0a789d3d-b5e5-4656-b321-ca7a8a11c240}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="WishPiX">
+      <UniqueIdentifier>{8fe21cb5-79b9-4487-bfd5-b0467b265562}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="WishPiX\Menu">
+      <UniqueIdentifier>{7ada0d7b-65ca-4624-acd4-a1e32ad8b01a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ResourceManager">
+      <UniqueIdentifier>{e3fd3d19-651b-45b7-80c9-9f29b47af6a9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="RSPix\Src\GREEN\Mix">
+      <UniqueIdentifier>{c67c378f-9da0-4adc-bc3e-902781d2d0e8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="RSPix\Src\ORANGE\DirtRect">
+      <UniqueIdentifier>{458d7b90-7e7c-4e15-8e19-e7dc176d39e0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="RSPix\Src\CYAN">
+      <UniqueIdentifier>{55222ab6-8026-4dbc-9aa1-761371140e46}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="RSPix\Src\CYAN\Unix">
+      <UniqueIdentifier>{15dc5c6c-6ae3-431d-9355-5b937a06eabf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="RSPix\Src\GREEN\InputEvent">
+      <UniqueIdentifier>{9dace214-727b-407f-a5b8-556722c1437d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="WishPiX\Prefs">
+      <UniqueIdentifier>{f041f20d-7788-4ea1-9e11-7486002d7878}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="WishPiX\Spry">
+      <UniqueIdentifier>{e19b97a9-ec83-42a6-8659-6260604e6c8b}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="RSPiX\Src\BLUE\unix\Bmouse.cpp.orig">
+      <Filter>RSPix\Src\BLUE\unix</Filter>
+    </None>
+    <None Include="RSPiX\Src\BLUE\unix\UnixBlue.h.orig">
+      <Filter>RSPix\Src\BLUE\unix</Filter>
+    </None>
+    <None Include="RSPiX\Src\BLUE\unix\Bjoy.cpp.orig">
+      <Filter>RSPix\Src\BLUE\unix</Filter>
+    </None>
+  </ItemGroup>
+</Project>

@@ -365,7 +365,11 @@
 
 #if defined(WIN32)
 	// For file timestamp.
+#ifdef __XBOX_360__
+	#include <xtl.h>
+#else
 	#include <windows.h>
+#endif
 	#include <time.h>
 	#include <sys/types.h>
 	#include <sys/stat.h>
@@ -5697,7 +5701,7 @@ void Play_GetApplicationDescriptor(			// Returns nothing.
 	ASSERT(strlen(DEFAULT_APP_TIMESTAMP) < sMaxBytes);
 	strcpy(pszText, DEFAULT_APP_TIMESTAMP);
 
-	#if defined(WIN32)
+	#if defined(WIN32) && !defined(__XBOX_360__)
 		char	szModuleFileName[RSP_MAX_PATH];
 		if (GetModuleFileName(NULL, szModuleFileName, sizeof(szModuleFileName)) > 0)
 			{

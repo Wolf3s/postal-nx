@@ -755,7 +755,7 @@ TRACE("blah\n");
 		TRACE("SDL Renderer set: %ix%i\n", FramebufferWidth, FramebufferHeight);
 #endif
         sdlTexture = SDL_CreateTexture(sdlRenderer, SDL_PIXELFORMAT_ARGB8888, SDL_TEXTUREACCESS_STREAMING, FramebufferWidth, FramebufferHeight);
-        if (!sdlTexture)
+		if (!sdlTexture)
         {
             char buf[128];
             SDL_snprintf(buf, sizeof (buf), "Couldn't create texture: %s", SDL_GetError());
@@ -840,7 +840,12 @@ extern void rspPresentFrame(void)
     for (int y = 0; y < FramebufferHeight; y++)
     {
         for (int x = 0; x < FramebufferWidth; x++, src++, dst++)
+#ifdef __XBOX_360__ 
+			// Xbox 360 is Big Endian so byte swap the colors.
+            *dst = SDL_Swap32(apeApp[*src].argb);
+#else
             *dst = apeApp[*src].argb;
+#endif
         }
 
     SDL_UpdateTexture(sdlTexture, NULL, TexturePointer, FramebufferWidth * 4);

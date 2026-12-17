@@ -7605,7 +7605,7 @@ static int16_t TmpFileName(								// Returns 0 if successfull, non-zero otherwi
 	{
 	int16_t sResult = 0;
 
-	#if defined(WIN32)
+	#if defined(WIN32) && !defined(__XBOX_360__)
 
 		char	szPath[RSP_MAX_PATH];
 		uint32_t	ulLen	= GetTempPath(sizeof(szPath), szPath);

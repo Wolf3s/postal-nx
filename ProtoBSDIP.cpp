@@ -236,7 +236,7 @@ int16_t RProtocolBSDIP::Startup(void)
 			{
 			ms_bWSAStartup = true;
 			
-			#ifdef WIN32
+			#if defined(WIN32) && !defined(__XBOX_360__)
 			// Confirm that this winsock implimentation supports 1.1.  If it supports
 			// version greater than 1.1 in addition to 1.1, it will still return 1.1
 			// since that's what we inquired about.
@@ -292,7 +292,7 @@ int16_t RProtocolBSDIP::Startup(void)
 //////////////////////////////////////////////////////////////////////////////
 void RProtocolBSDIP::Shutdown(void)
 	{
-	#ifdef WIN32
+	#if defined(WIN32) && !defined(__XBOX_360__)
 	if (ms_bWSASetBlockingHook)
 		{
 		// Remove blocking hook
@@ -1439,7 +1439,7 @@ int16_t RProtocolBSDIP::GetAddress(					// Returns 0 if successfull, non-zero ot
 	uint16_t usPort,											// In:  Host's port number
 	RSocket::Address* paddress)						// Out: Address
 	{
-#if PLATFORM_UNIX
+#if defined(PLATFORM_UNIX) || defined(__XBOX_360__)
     return(-1);  // !!! FIXME
 #else
 	int16_t sResult = 0;
@@ -1545,7 +1545,7 @@ void RProtocolBSDIP::SetAddressPort(
 // while calling this, so it seems like a better idea to return 0 all the time.
 ////////////////////////////////////////////////////////////////////////////////
 /* static */
-#ifdef WIN32
+#if defined(WIN32) && !defined(__XBOX_360__)
 intptr_t CALLBACK RProtocolBSDIP::BlockingHook(void)
 	{
 	// !!!

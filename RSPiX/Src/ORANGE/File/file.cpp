@@ -151,7 +151,11 @@
 
 #ifdef WIN32
 #define WIN32_LEAN_AND_MEAN 1
+#ifdef __XBOX_360__
+#include <xtl.h>
+#else
 #include <windows.h>
+#endif
 #include <io.h>
 #include <direct.h>
 #include <malloc.h>
@@ -162,7 +166,9 @@
 #ifndef R_OK
 #define R_OK 04
 #endif
+#ifndef __XBOX_360__
 typedef HRESULT (WINAPI *fnSHGetFolderPathW)(HWND hwnd, int nFolder, HANDLE hToken, DWORD dwFlags, LPWSTR pszPath);
+#endif
 #endif
 
 #include "Blue.h"
@@ -356,7 +362,7 @@ extern const char *FindCorrectFile(const char *_pszName, const char *pszMode)
 
     static bool initialized = false;
     static bool nohomedir = false;
-    static char prefpath[PATH_MAX];
+	static char prefpath[PATH_MAX];
     if (!initialized)
     {
         TRACE("FindCorrectFile initializing...\n");
@@ -367,7 +373,7 @@ extern const char *FindCorrectFile(const char *_pszName, const char *pszMode)
         }
         else
         {
-            #ifdef WIN32
+            #if defined(WIN32) && !defined(__XBOX_360__)
             /*
              * Vista and later has a new API for this, but SHGetFolderPath works there,
              *  and apparently just wraps the new API. This is the new way to do it:
@@ -405,6 +411,8 @@ extern const char *FindCorrectFile(const char *_pszName, const char *pszMode)
             if (prefpath[strlen(prefpath)-1] != '/') strcat(prefpath, "/");
 
             strcat(prefpath, "Library/Application Support/Postal Plus/");
+			#elif defined(__XBOX_360__)
+            strcpy(prefpath,  "game:\\");
             #else
             const char *homedir = getenv("HOME");
             const char *xdghomedir = getenv("XDG_DATA_HOME");
@@ -441,7 +449,8 @@ extern const char *FindCorrectFile(const char *_pszName, const char *pszMode)
                 {
                     *i = '\0';
                     mkdir(prefpath, 0700);
-                    *i = '/';
+
+					*i = '/';
                 }
             }
             mkdir(prefpath, 0700);
@@ -455,6 +464,14 @@ extern const char *FindCorrectFile(const char *_pszName, const char *pszMode)
     static char finalname[PATH_MAX];
     static bool bail_early = true;
 
+#ifdef __XBOX_360__ // Xbox 360: Normalize the paths.
+    for (char *p = pszName; *p; ++p)
+    {
+        if (*p == '/')
+            *p = '\\';
+    }
+#endif
+
     if (nohomedir)
         strcpy(finalname, pszName);
 
@@ -467,7 +484,7 @@ extern const char *FindCorrectFile(const char *_pszName, const char *pszMode)
         sprintf(finalname, "%s%s", prefpath, pszName);
     }
 
-    locateCorrectCase(finalname);
+	locateCorrectCase(finalname);
 
     if (bail_early)  // don't choose between prefpath and basedir?
         return(finalname);
@@ -479,7 +496,7 @@ extern const char *FindCorrectFile(const char *_pszName, const char *pszMode)
         for (char *ptr = finalname; *ptr; ptr++)
         {
             if (((*ptr == '/') || (*ptr == '\\')) && (ptr != finalname))
-            {
+			{
                 *ptr = '\0';
                 if (access(finalname, F_OK) == -1)
                 {
@@ -491,7 +508,7 @@ extern const char *FindCorrectFile(const char *_pszName, const char *pszMode)
                     #endif
                 }
                 *ptr = '/';
-            }
+			}
         }
 
         // read AND write.  :/   Copy the file if it's not there.
@@ -524,7 +541,7 @@ extern const char *FindCorrectFile(const char *_pszName, const char *pszMode)
             locateCorrectCase(finalname);
         }
     }
-	
+
 	TRACE("finalname is \"%s\"\n", finalname);
 
     return finalname;

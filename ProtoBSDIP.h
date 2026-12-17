@@ -31,8 +31,11 @@
 #ifndef PROTOBSDIP_H
 #define PROTOBSDIP_H
 
-#ifdef WIN32
+#if defined(WIN32) && !defined(__XBOX_360__)
 #include <winsock.h>
+#elif defined(__XBOX_360__)
+#include <xtl.h>
+#include <winsockx.h>
 #else
 // (that should just about cover it... --ryan.)
 #include <stdio.h>
@@ -278,7 +281,7 @@ class RProtocolBSDIP : public RSocket::RProtocol
 
 	protected:
 
-		#ifdef WIN32
+		#if defined(WIN32) && !defined(__XBOX_360__)
 		// This is a blocking-hook callback function.
 		static intptr_t CALLBACK BlockingHook(void);
 		#endif

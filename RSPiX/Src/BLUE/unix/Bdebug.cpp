@@ -105,6 +105,12 @@ char* Debug_FileName(char* pszPath)
 #include <android/log.h>
 #define LOGI(...) ((void)__android_log_print(ANDROID_LOG_INFO,"DUKE", __VA_ARGS__))
 #endif
+
+#ifdef __XBOX_360__
+#include <xtl.h>
+extern "C" int DbgPrint(const char *, ...);
+#endif
+
 ///////////////////////////////////////////////////////////////////////////////
 //
 // Output a formatted debug string to the debug terminal/window.
@@ -112,14 +118,15 @@ char* Debug_FileName(char* pszPath)
 ///////////////////////////////////////////////////////////////////////////////
 void rspTrace(char *frmt, ... )
 	{
- 
-#if 0 
+	
 		va_list varp;
 		  
 		va_start(varp, frmt);    
- 
+#ifdef __XBOX_360__
+		DbgPrint(frmt);
+#else
 		vfprintf(stderr, frmt, varp);
- 
+#endif 
 
  
 	 FILE*	fs	= NULL;	// NOTE that we never fclose this so we can get 
@@ -130,10 +137,9 @@ void rspTrace(char *frmt, ... )
 		{
 		// Attempt to open (Note that we never close this -- the system does).
 		// This will probably show up as a leak.
-		fs	= fopen("TRACE.TXT", "a+");
+		fs	= fopen("game:\\trace.txt", "a+");
 		if (fs)
 		{
-			 
 			char szOutput[512];
 			vsnprintf(szOutput, 512, frmt, varp);
 			fprintf(fs, szOutput);
@@ -143,7 +149,6 @@ void rspTrace(char *frmt, ... )
 	
 
 		va_end(varp);
- #endif
 	}
 
 ///////////////////////////////////////////////////////////////////////////////

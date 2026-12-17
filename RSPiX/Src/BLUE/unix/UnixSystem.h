@@ -260,13 +260,27 @@ inline char *itoa(int l, char *buf, int bufsize)
     return(buf);
 }
 
+#ifndef _XBOX
 #define strnicmp(x, y, z) strncasecmp(x, y, z)
+#endif
 #define _ltoa(x, y, z) ltoa(x, y, z)
 
+
+#ifndef LONG_MAX
 #define LONG_MAX 0x7FFFFFFFL
+#endif
+
+#ifndef LONG_MIN
 #define LONG_MIN ((long) 0x80000000L) 
+#endif
+
+#ifndef INT_MAX
 #define INT_MAX 0x7FFF/0x7FFFFFFF
+#endif
+
+#ifndef SHRT_MAX
 #define SHRT_MAX 0x7FFF
+#endif
 
 #endif // UNIXSYSTEM_H
 //////////////////////////////////////////////////////////////////////////////

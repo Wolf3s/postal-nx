@@ -729,7 +729,11 @@ extern void CutSceneStart(
 
 	// Open the realm prefs file
 	RPrefs prefsRealm;
+#ifdef __XBOX_360__
+	if (prefsRealm.Open(FullPathHD(g_GameSettings.m_pszRealmPrefsFile), "rb") != 0)
+#else
 	if (prefsRealm.Open(FullPathHD(g_GameSettings.m_pszRealmPrefsFile), "rt") != 0)
+#endif
 		{
 		TRACE("CutSceneStart(): Error opening prefs file.\n");
 		return ;
